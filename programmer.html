@@ -6,8 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
     <title>Détails Compétence Programmer - Regis Japhet</title>
     <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
     <link href="css/styles.css" rel="stylesheet" />
     
     <style>
@@ -24,8 +23,110 @@
 
         body {
             background: var(--bg-gradient);
-            font-family: 'Muli', sans-serif;
+            font-family: 'Inter', sans-serif;
             color: #1e293b;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            text-transform: none;
+            letter-spacing: -0.02em;
+        }
+
+        #sideNav {
+            background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 4px 0 24px rgba(15, 23, 42, 0.18);
+        }
+
+        .sidebar-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem 1rem;
+        }
+
+        .sidebar-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 0.7rem;
+        }
+
+        .sidebar-name {
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.94rem;
+            line-height: 1.25;
+        }
+
+        .sidebar-role {
+            color: #94a3b8;
+            font-size: 0.74rem;
+            margin-top: 0.2rem;
+        }
+
+        #sideNav .navbar-nav {
+            width: 100%;
+            padding: 0 0.8rem;
+        }
+
+        #sideNav .nav-section-label {
+            color: #64748b;
+            font-size: 0.66rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 0.7rem 0.75rem 0.25rem;
+            text-align: left;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link {
+            color: #cbd5e1;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: none;
+            letter-spacing: 0;
+            padding: 0.48rem 0.8rem;
+            border-radius: 9px;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: var(--transition);
+            text-align: left;
+            margin-bottom: 0.14rem;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            color: #ffffff;
+            background: var(--primary-color);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+        }
+
+        .sidebar-comp-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            flex-shrink: 0;
         }
 
         .resume-section-content {
@@ -392,19 +493,164 @@
         .evidence-img-container:hover .evidence-overlay {
             opacity: 1;
         }
+
+        .ce-meta-box {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin-top: 1.75rem;
+        }
+
+        .ce-meta-box h6 {
+            color: #67e8f9;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.78rem;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.65rem;
+        }
+
+        .ce-meta-box ul {
+            margin-bottom: 0;
+            padding-left: 1.2rem;
+            font-size: 0.92rem;
+            opacity: 0.92;
+        }
+
+        .level-nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .level-pill {
+            background: #ffffff;
+            color: #1e293b;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 999px;
+            padding: 0.55rem 1.25rem;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .level-pill:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-hover);
+            background: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .level-heading {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .level-heading h4 {
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0;
+            font-size: 1.3rem;
+        }
+
+        .level-tag {
+            background: var(--primary-color);
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.78rem;
+            padding: 0.3rem 0.85rem;
+            border-radius: 30px;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .level-tag-n2 {
+            background: #0891b2;
+        }
+
+        .level-tag-n3 {
+            background: #155e75;
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            margin-left: 0.65rem;
+            vertical-align: middle;
+        }
+
+        .status-pill-progress {
+            background: #cffafe;
+            color: #155e75;
+            border: 1px solid #67e8f9;
+        }
+
+        .status-pill-upcoming {
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+        }
+
+        .pending-proof-box {
+            background: #f8fafc;
+            border: 1.5px dashed #cbd5e1;
+            border-radius: 12px;
+            padding: 1.15rem 1.35rem;
+            color: #475569;
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
     </style>
 </head>
 
 <body id="page-top">
     <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-info fixed-top" id="sideNav">
-        <a class="navbar-brand js-scroll-trigger" href="index.html">
-            <span class="d-block d-lg-none">Regis Japhet</span>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+        <a class="navbar-brand" href="index.html">
+            <span class="d-block d-lg-none fw-bold">Regis Japhet</span>
+            <div class="d-none d-lg-flex sidebar-profile">
+                <div class="sidebar-avatar">RJ</div>
+                <div class="sidebar-name">Regis Japhet</div>
+                <div class="sidebar-role">Compétence · Programmer</div>
+            </div>
         </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link" href="index.html">Retour Accueil</a></li>
-                <li class="nav-item"><a class="nav-link" href="index.html#compétences">Mes Compétences</a></li>
+                <li class="nav-section-label">Site</li>
+                <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="projets.html"><i class="fa-solid fa-layer-group"></i> Projets</a></li>
+
+                <li class="nav-section-label">Cette page</li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-1"><i class="fa-solid fa-1"></i> Niveau 1 (BUT 1 - S1)</a></li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-2"><i class="fa-solid fa-2"></i> Niveau 2 (BUT 1 - S2)</a></li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-3"><i class="fa-solid fa-3"></i> Niveau 3 (BUT 2 - S3)</a></li>
+
+                <li class="nav-section-label">Compétences BUT</li>
+                <li class="nav-item"><a class="nav-link" href="administrer.html"><span class="sidebar-comp-dot" style="background: #f59e0b;"></span> Administrer</a></li>
+                <li class="nav-item"><a class="nav-link" href="connecter.html"><span class="sidebar-comp-dot" style="background: #2563eb;"></span> Connecter</a></li>
+                <li class="nav-item"><a class="nav-link active" href="programmer.html"><span class="sidebar-comp-dot" style="background: #ffffff;"></span> Programmer</a></li>
+                <li class="nav-item"><a class="nav-link" href="rapprocher.html"><span class="sidebar-comp-dot" style="background: #65a30d;"></span> Rapprocher</a></li>
+                <li class="nav-item"><a class="nav-link" href="unifier.html"><span class="sidebar-comp-dot" style="background: #60a5fa;"></span> Unifier</a></li>
             </ul>
         </div>
     </nav>
@@ -418,15 +664,50 @@
                 <div class="competence-header">
                     <h1>Programmer</h1>
                     <p>
-                        Créer, développer et optimiser des applications logicielles, des outils d'automatisation réseau et des infrastructures de sites Web. 
-                        Ce pôle certifie une excellente maîtrise de l'algorithmique en Python, des bases de données relationnelles SQL et des technologies Web modernes.
+                        <strong>Créer des outils et applications informatiques pour les R&amp;T.</strong> Développer et optimiser des applications logicielles, des scripts d'automatisation réseau, des bases de données et des sites Web adaptés aux infrastructures R&amp;T.
                     </p>
+                    <div class="row g-3 mt-1">
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-briefcase me-1"></i> Situations professionnelles</h6>
+                                <ul>
+                                    <li>Conception, déploiement et maintenance du système d'information d'une entreprise</li>
+                                    <li>Automatisation du déploiement et de la maintenance des outils logiciels</li>
+                                    <li>Développement d'outils informatiques à usage interne d'une équipe</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-check-double me-1"></i> Composantes essentielles (CE)</h6>
+                                <ul>
+                                    <li><strong>CE3.01</strong> : en étant à l'écoute des besoins du client</li>
+                                    <li><strong>CE3.02</strong> : en documentant le travail réalisé</li>
+                                    <li><strong>CE3.03</strong> : en utilisant les outils numériques à bon escient</li>
+                                    <li><strong>CE3.04</strong> : en choisissant les outils de développement adaptés</li>
+                                    <li><strong>CE3.05</strong> : en intégrant les problématiques de sécurité</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Level Navigation -->
+                <div class="level-nav-pills">
+                    <a href="#niveau-1" class="level-pill"><i class="fa-solid fa-1 me-2"></i>Niveau 1 (BUT 1 · S1) : S'intégrer dans un service informatique</a>
+                    <a href="#niveau-2" class="level-pill"><i class="fa-solid fa-2 me-2"></i>Niveau 2 (BUT 1 · S2) : Développer une application R&amp;T</a>
+                    <a href="#niveau-3" class="level-pill"><i class="fa-solid fa-3 me-2"></i>Niveau 3 (BUT 2 · S3) : Piloter un projet de développement R&amp;T</a>
                 </div>
 
                 <!-- AC Grid Showcase -->
                 <div class="ac-grid-container">
                     <h3 class="mb-4 fw-bold" style="color: #0f172a;">Apprentissages Critiques (AC)</h3>
                     <p class="text-muted mb-4">Cliquez sur un apprentissage critique pour faire défiler la page et voir ses preuves et détails techniques correspondants.</p>
+
+                    <div class="level-heading" id="niveau-1">
+                        <span class="level-tag">Niveau 1 · BUT 1 (S1)</span>
+                        <h4>S'intégrer dans un service informatique</h4>
+                    </div>
                     
                     <div class="row g-4">
                         <!-- AC 13.01 -->
@@ -495,11 +776,109 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- Niveau 2 Grid -->
+                    <div class="level-heading mt-5" id="niveau-2">
+                        <span class="level-tag level-tag-n2">Niveau 2 · BUT 1 (S2)</span>
+                        <h4>Développer une application R&amp;T</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2301')">
+                                <span class="ac-badge">AC23.01</span>
+                                <h4>Automatiser l'administration système avec des scripts</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2302')">
+                                <span class="ac-badge">AC23.02</span>
+                                <h4>Développer une application à partir d'un cahier des charges donné, pour le Web ou les périphériques mobiles</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2303')">
+                                <span class="ac-badge">AC23.03</span>
+                                <h4>Utiliser un protocole réseau pour programmer une application client/serveur</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2304')">
+                                <span class="ac-badge">AC23.04</span>
+                                <h4>Installer, administrer un système de gestion de données</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2305')">
+                                <span class="ac-badge">AC23.05</span>
+                                <h4>Accéder à un ensemble de données depuis une application et/ou un site web</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 3 Grid -->
+                    <div class="level-heading mt-5" id="niveau-3">
+                        <span class="level-tag level-tag-n3">Niveau 3 · BUT 2 (S3)</span>
+                        <h4>Piloter un projet de développement d'une application R&amp;T</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3301')">
+                                <span class="ac-badge">AC33.01</span>
+                                <h4>Élaborer les spécifications techniques et le cahier des charges d'une application informatique</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3302')">
+                                <span class="ac-badge">AC33.02</span>
+                                <h4>Mettre en place un environnement de travail collaboratif</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3303')">
+                                <span class="ac-badge">AC33.03</span>
+                                <h4>Participer à la formation des utilisateurs</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3304')">
+                                <span class="ac-badge">AC33.04</span>
+                                <h4>Déployer et maintenir une solution informatique</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3305')">
+                                <span class="ac-badge">AC33.05</span>
+                                <h4>S'informer sur les évolutions et les nouveautés technologiques</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3306')">
+                                <span class="ac-badge">AC33.06</span>
+                                <h4>Sécuriser l'environnement numérique d'une application</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Detailed sections -->
                 <h2 class="detail-section-title">Dossier de Preuves Détaillé</h2>
                 <div class="ac-details-list">
+
+                    <div class="level-heading">
+                        <span class="level-tag">Niveau 1 · BUT 1 (S1)</span>
+                        <h4>S'intégrer dans un service informatique</h4>
+                    </div>
                     
                     <!-- Detail AC13.01 -->
                     <div class="ac-detail-card" id="AC1301">
@@ -587,9 +966,15 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Dans le cadre du module IoT du projet Pépinière, nous avons lu, testé et adapté des programmes d'exemples <strong>Arduino C/C++</strong> (bibliothèques <code>Arduino_SensorKit</code> et <code>SoftwareSerial</code>) sous <strong>Arduino IDE</strong> en vérifiant les sorties sur le moniteur série, afin de diagnostiquer les erreurs et d'aboutir au programme définitif pilotant le shield <strong>LA66 LoRaWAN</strong> par commandes AT (identifiants OTAA DevEUI, AppEUI, AppKey).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Python 3 Algorithmie</span>
+                                <span class="tool-tag">Arduino IDE / C++ (LoRaWAN AT)</span>
                                 <span class="tool-tag">Tests logiques & conditions</span>
                                 <span class="tool-tag">Traitement de chaînes (strings)</span>
                             </div>
@@ -600,12 +985,22 @@
                         </div>
                         
                         <div class="row">
-                            <div class="col-lg-12">
+                            <div class="col-lg-6">
                                 <a href="CR/TP1v3/" class="proof-file-btn" target="_blank">
                                     <i class="fa-solid fa-folder-open text-warning fa-2x"></i>
                                     <div class="proof-file-info">
                                         <span class="proof-file-name">Dossier : Scripts d'algorithmes Python (TP1v3)</span>
                                         <span class="proof-file-size">Dossier de fichiers Python | palindrome.py, maximum.py, celsius_to_fahrenheit.py, bonjourprenom.py</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                            <div class="col-lg-6">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Tests, débogage au moniteur série et adaptation du programme Arduino C++ pour le module LoRaWAN LA66</span>
                                     </div>
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
@@ -641,11 +1036,17 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Le projet Pépinière a mobilisé le développement de nombreux scripts <strong>Python</strong> appliqués aux réseaux, à la sécurité et à l'exploitation : scripts <strong>Scapy</strong> pour les tests de sécurité VLAN Hopping (<code>switch_spoofing.py</code> envoyant des trames DTP et <code>double_tagging.py</code> forgeant des trames ICMP 802.1Q doublement taguées), script d'extraction et de reconstruction audio des flux <strong>RTP/VoIP</strong> à partir de captures réseau, script de collecte des mesures <strong>ChirpStack / MQTT</strong> vers l'intranet et script d'administration automatisée des conteneurs <strong>Docker</strong>.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
-                                <span class="tool-tag">Python 3 (Requests HTTP)</span>
+                                <span class="tool-tag">Python 3 (Requests HTTP & Scapy)</span>
                                 <span class="tool-tag">Expressions Régulières (Regex)</span>
-                                <span class="tool-tag">Outils réseaux d'automatisation</span>
+                                <span class="tool-tag">Scripts sécurité (VLAN Hopping & RTP)</span>
+                                <span class="tool-tag">Automatisation Docker & MQTT</span>
                                 <span class="tool-tag">Gestion d'adresses MAC</span>
                             </div>
                         </div>
@@ -671,6 +1072,16 @@
                                     <div class="proof-file-info">
                                         <span class="proof-file-name">Dossier : Scripts d'algorithmes et listes (TP5)</span>
                                         <span class="proof-file-size">Scripts Python | creation_liste.py, hello.py, ip.py</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Scripts Python Scapy (switch_spoofing.py, double_tagging.py), reconstruction audio RTP, collecte IoT et gestion Docker</span>
                                     </div>
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
@@ -724,10 +1135,16 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Dans le projet Pépinière, nous avons conçu et déployé dans un conteneur Docker une <strong>application web intranet développée avec Flask</strong>, servant de tableau de bord centralisé pour afficher les mesures environnementales en temps réel des capteurs LoRaWAN ainsi que les flux vidéo des caméras IP de l'entreprise.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">HTML5 Sémantique</span>
                                 <span class="tool-tag">Feuilles de styles CSS3</span>
+                                <span class="tool-tag">Application Web Flask (Intranet)</span>
                                 <span class="tool-tag">Formulaires & Menus d'OS</span>
                                 <span class="tool-tag">Responsive Design</span>
                             </div>
@@ -738,12 +1155,22 @@
                         </div>
                         
                         <div class="row">
-                            <div class="col-lg-12">
+                            <div class="col-lg-6">
                                 <a href="CR/TP2/" class="proof-file-btn" target="_blank">
                                     <i class="fa-solid fa-folder-open text-warning fa-2x"></i>
                                     <div class="proof-file-info">
                                         <span class="proof-file-name">Dossier : Site Web TP2</span>
                                         <span class="proof-file-size">Livrables Web HTML/CSS | boites.html, formulaire.html, menuHorizontal.html, test.css</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                            <div class="col-lg-6">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Application web intranet Flask conteneurisée et tableau de bord de supervision IoT / caméras IP</span>
                                     </div>
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
@@ -767,9 +1194,15 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Le projet Pépinière met en pratique la gestion de données dans une architecture conteneurisée réelle : déploiement d'une base de données <strong>MySQL</strong> dans un conteneur Docker dédié, reliée à l'application web <strong>Flask</strong> via l'ORM <strong>SQLAlchemy</strong> pour persister les données de l'entreprise ainsi que les relevés de température et d'humidité transmis par les capteurs LoRaWAN (via ChirpStack et MQTT).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">PostgreSQL / pgAdmin4</span>
+                                <span class="tool-tag">MySQL & SQLAlchemy (Docker)</span>
                                 <span class="tool-tag">Jupyter Notebooks SQL</span>
                                 <span class="tool-tag">Requêtes de Jointures</span>
                                 <span class="tool-tag">Fonctions d'agrégations (SUM, AVG)</span>
@@ -797,6 +1230,16 @@
                                     <div class="proof-file-info">
                                         <span class="proof-file-name">Compte rendu TP2 - SQL (R2.08)</span>
                                         <span class="proof-file-size">Jupyter Notebook | Requêtes d'agrégation et Vues SQL</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Base de données MySQL sous Docker, ORM SQLAlchemy/Flask et stockage des mesures IoT (ChirpStack/MQTT)</span>
                                     </div>
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
@@ -838,11 +1281,17 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Réalisé en équipe de 5 étudiants, le projet Pépinière a exigé une coordination étroite entre les pôles réseau, systèmes, téléphonie, IoT et développement web : organisation structurée par <strong>matrice RACI</strong>, suivi d'avancement sur <strong>diagramme de Gantt</strong> et journal de bord partagé, et utilisation de <strong>conteneurs Docker</strong> pour standardiser et déployer facilement les services développés par chacun.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Git / GitHub / GitLab</span>
                                 <span class="tool-tag">Notebooks Jupyter Partagés</span>
                                 <span class="tool-tag">Pair Programming</span>
+                                <span class="tool-tag">RACI / Gantt / Docker</span>
                                 <span class="tool-tag">SAÉ Intégrations logicielles</span>
                             </div>
                         </div>
@@ -863,11 +1312,21 @@
                                 </a>
                             </div>
                             <div class="col-lg-6">
-                                <a href="CR/Compte_rendu_final_DIAZENZA_MOUANDA__Regis_Japhet/SAE_12_CR_finale.ipynb" class="proof-file-btn" target="_blank">
+                                <a href="CR/SAE_12_CR_finale.ipynb" class="proof-file-btn" target="_blank">
                                     <i class="fa-solid fa-book text-success fa-2x"></i>
                                     <div class="proof-file-info">
                                         <span class="proof-file-name">Notebook de Projet Final SAE1.2</span>
                                         <span class="proof-file-size">Jupyter Notebook | Livrable final collaboratif du groupe</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Travail d'équipe à 5, coordination RACI/Gantt, journal de bord et services conteneurisés Docker</span>
                                     </div>
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
@@ -884,6 +1343,213 @@
                                     <i class="fa-solid fa-magnifying-glass-plus"></i> Auto-évaluation et versionnage de code Git
                                 </div>
                             </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 2 Details -->
+                    <div class="level-heading mt-5">
+                        <span class="level-tag level-tag-n2">Niveau 2 · BUT 1 (S2)</span>
+                        <h4>Développer une application R&amp;T</h4>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2301">
+                        <span class="detail-badge">AC 23.01</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Automatiser l'administration système avec des scripts</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière &amp; TP Linux</h6>
+                            <p>Développement d'un <strong>script d'administration Docker</strong> simplifiant le démarrage, l'arrêt et la supervision des conteneurs de l'entreprise, scripts de connexion montant automatiquement les lecteurs réseau Active Directory à l'ouverture de session et scripts Bash d'administration Linux (TP4 R202).</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-info"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Script d'administration des conteneurs Docker et scripts de montage réseau</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                            <div class="col-lg-6">
+                                <a href="CR/Compte-rendu_TP4_R202.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Compte rendu TP4 (R202)</span>
+                                        <span class="proof-file-size">PDF | Automatisation par scripts Bash d'administration système</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2302">
+                        <span class="detail-badge">AC 23.02</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Développer une application à partir d'un cahier des charges donné, pour le Web ou les périphériques mobiles</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Conception et déploiement d'une <strong>application web intranet développée avec Flask</strong> en réponse au cahier des charges de la pépinière, proposant un tableau de bord centralisé pour le suivi des capteurs LoRaWAN et la visualisation des flux vidéo des caméras IP.</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-info"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Application web intranet Flask et tableau de bord centralisé (IoT &amp; vidéo IP)</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2303">
+                        <span class="detail-badge">AC 23.03</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Utiliser un protocole réseau pour programmer une application client/serveur</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Exploitation de protocoles réseau dans des programmes Python : collecte de mesures IoT via le protocole <strong>MQTT</strong> (ChirpStack vers l'intranet Flask), génération et analyse de trames réseau avec <strong>Scapy</strong> (DTP, 802.1Q, ICMP) et extraction de flux <strong>RTP</strong>.</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-info"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Intégration MQTT/ChirpStack en Python, protocoles réseaux Scapy et analyse RTP</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2304">
+                        <span class="detail-badge">AC 23.04</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Installer, administrer un système de gestion de données</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Installation et administration d'un serveur de base de données <strong>MySQL</strong> conteneurisé sous Docker, isolé sur son conteneur dédié et configuré pour héberger durablement les données de l'intranet ainsi que les relevés des capteurs environnementaux LoRaWAN.</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-info"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Déploiement et administration d'une base de données MySQL sous Docker</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2305">
+                        <span class="detail-badge">AC 23.05</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Accéder à un ensemble de données depuis une application et/ou un site web</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Connexion de l'application web <strong>Flask</strong> à la base de données <strong>MySQL</strong> grâce à l'ORM <strong>SQLAlchemy</strong>, permettant de lire, enregistrer et afficher en temps réel sur l'interface web les données de température et d'humidité collectées par les capteurs IoT.</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-info"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Accès aux données MySQL depuis l'application web Flask via SQLAlchemy</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 3 Details -->
+                    <div class="level-heading mt-5">
+                        <span class="level-tag level-tag-n3">Niveau 3 · BUT 2 (S3)</span>
+                        <h4>Piloter un projet de développement d'une application R&amp;T</h4>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3301">
+                        <span class="detail-badge">AC 33.01</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Élaborer les spécifications techniques et le cahier des charges d'une application informatique</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3302">
+                        <span class="detail-badge">AC 33.02</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Mettre en place un environnement de travail collaboratif</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3303">
+                        <span class="detail-badge">AC 33.03</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Participer à la formation des utilisateurs</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3304">
+                        <span class="detail-badge">AC 33.04</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Déployer et maintenir une solution informatique</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3305">
+                        <span class="detail-badge">AC 33.05</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>S'informer sur les évolutions et les nouveautés technologiques</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3306">
+                        <span class="detail-badge">AC 33.06</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Sécuriser l'environnement numérique d'une application</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
                         </div>
                     </div>
 

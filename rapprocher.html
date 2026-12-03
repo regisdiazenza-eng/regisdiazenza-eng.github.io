@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Détails Compétence Rapprocher - Regis Japhet</title>
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+
+    <style>
+        :root {
+            --primary-color: #65a30d; /* Green ROM */
+            --primary-hover: #4d7c0f;
+            --accent-color: #ecfccb;
+            --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            --card-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            --card-hover-shadow: 0 20px 35px rgba(101, 163, 13, 0.14);
+            --border-radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body {
+            background: var(--bg-gradient);
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            text-transform: none;
+            letter-spacing: -0.02em;
+        }
+
+        #sideNav {
+            background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 4px 0 24px rgba(15, 23, 42, 0.18);
+        }
+
+        .sidebar-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem 1rem;
+        }
+
+        .sidebar-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 0.7rem;
+        }
+
+        .sidebar-name {
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.94rem;
+            line-height: 1.25;
+        }
+
+        .sidebar-role {
+            color: #94a3b8;
+            font-size: 0.74rem;
+            margin-top: 0.2rem;
+        }
+
+        #sideNav .navbar-nav {
+            width: 100%;
+            padding: 0 0.8rem;
+        }
+
+        #sideNav .nav-section-label {
+            color: #64748b;
+            font-size: 0.66rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 0.7rem 0.75rem 0.25rem;
+            text-align: left;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link {
+            color: #cbd5e1;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: none;
+            letter-spacing: 0;
+            padding: 0.48rem 0.8rem;
+            border-radius: 9px;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: var(--transition);
+            text-align: left;
+            margin-bottom: 0.14rem;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            color: #ffffff;
+            background: var(--primary-color);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+        }
+
+        .sidebar-comp-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .resume-section-content {
+            padding-top: 5rem !important;
+            padding-bottom: 5rem !important;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .competence-header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: white;
+            border-radius: var(--border-radius);
+            padding: 3rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+            border-left: 6px solid var(--primary-color);
+        }
+
+        .competence-header h1 {
+            font-weight: 800;
+            font-size: 2.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .competence-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 850px;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        .ce-meta-box {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin-top: 1.75rem;
+        }
+
+        .ce-meta-box h6 {
+            color: #bef264;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.78rem;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.65rem;
+        }
+
+        .ce-meta-box ul {
+            margin-bottom: 0;
+            padding-left: 1.2rem;
+            font-size: 0.92rem;
+            opacity: 0.92;
+        }
+
+        .level-nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .level-pill {
+            background: #ffffff;
+            color: #1e293b;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 999px;
+            padding: 0.55rem 1.25rem;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .level-pill:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-hover);
+            background: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .level-heading {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .level-heading h4 {
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0;
+            font-size: 1.3rem;
+        }
+
+        .level-tag {
+            background: var(--primary-color);
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.78rem;
+            padding: 0.3rem 0.85rem;
+            border-radius: 30px;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .level-tag-secondary {
+            background: #3f6212;
+        }
+
+        .ac-grid-container {
+            margin-bottom: 4rem;
+        }
+
+        .ac-grid-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.85);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            position: relative;
+        }
+
+        .ac-grid-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--card-hover-shadow);
+            border-color: rgba(101, 163, 13, 0.35);
+        }
+
+        .ac-grid-card .ac-badge {
+            background: rgba(101, 163, 13, 0.12);
+            color: #4d7c0f;
+            font-weight: 800;
+            padding: 0.35rem 0.85rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            width: fit-content;
+            margin-bottom: 1.25rem;
+            border: 1px solid rgba(101, 163, 13, 0.2);
+            letter-spacing: 0.05em;
+        }
+
+        .ac-grid-card h4 {
+            font-size: 1.08rem;
+            font-weight: 700;
+            line-height: 1.5;
+            color: #0f172a;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .ac-grid-card .explore-link {
+            color: #4d7c0f;
+            font-weight: 800;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: auto;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+
+        .ac-grid-card .explore-link i {
+            transition: var(--transition);
+        }
+
+        .ac-grid-card:hover .explore-link i {
+            transform: translateX(6px);
+        }
+
+        .detail-section-title {
+            font-weight: 800;
+            font-size: 2.25rem;
+            color: #0f172a;
+            margin-top: 4rem;
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .detail-section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 70px;
+            height: 4px;
+            background: var(--primary-color);
+            border-radius: 2px;
+        }
+
+        .ac-detail-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: var(--border-radius);
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+            position: relative;
+            border-top: 4px solid #e2e8f0;
+        }
+
+        .ac-detail-card:hover {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+        }
+
+        .ac-detail-card.highlight-pulse {
+            animation: highlightPulse 2.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        @keyframes highlightPulse {
+            0% {
+                box-shadow: 0 0 0 0px rgba(101, 163, 13, 0.6);
+                border-color: rgba(101, 163, 13, 0.6);
+                border-top-color: rgba(101, 163, 13, 0.9);
+            }
+            50% {
+                box-shadow: 0 0 0 20px rgba(101, 163, 13, 0);
+                border-color: rgba(101, 163, 13, 0.3);
+                border-top-color: rgba(101, 163, 13, 0.9);
+            }
+            100% {
+                box-shadow: var(--card-shadow);
+                border-color: #e2e8f0;
+                border-top-color: var(--primary-color);
+            }
+        }
+
+        .ac-detail-card .detail-badge {
+            background: linear-gradient(135deg, #65a30d 0%, #4d7c0f 100%);
+            color: white;
+            font-weight: 800;
+            padding: 0.5rem 1.25rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 10px rgba(101, 163, 13, 0.22);
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.05em;
+        }
+
+        .ac-detail-card h3 {
+            font-weight: 800;
+            font-size: 1.55rem;
+            color: #0f172a;
+            margin-bottom: 1.75rem;
+            line-height: 1.4;
+        }
+
+        .ac-detail-info-block {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--primary-color);
+            border-right: 1px solid #e2e8f0;
+            border-top: 1px solid #e2e8f0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .ac-detail-info-block h6 {
+            font-weight: 800;
+            color: #475569;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .ac-detail-info-block p {
+            margin-bottom: 0;
+            color: #334155;
+            line-height: 1.6;
+            font-size: 0.98rem;
+        }
+
+        .tools-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .tool-tag {
+            background: #f1f5f9;
+            color: #334155;
+            font-weight: 700;
+            font-size: 0.82rem;
+            padding: 0.35rem 0.85rem;
+            border-radius: 30px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .proof-section-header {
+            font-weight: 800;
+            color: #0f172a;
+            font-size: 1.1rem;
+            margin-top: 1.75rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .proof-file-btn {
+            display: flex;
+            align-items: center;
+            padding: 1.25rem 1.5rem;
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 12px;
+            color: #1e293b;
+            text-decoration: none;
+            transition: var(--transition);
+            margin-bottom: 1rem;
+        }
+
+        .proof-file-btn:hover {
+            border-color: var(--primary-color);
+            background: rgba(101, 163, 13, 0.03);
+            color: #0f172a;
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+            text-decoration: none;
+        }
+
+        .proof-file-info {
+            margin-left: 1.25rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .proof-file-name {
+            font-weight: 750;
+            font-size: 0.98rem;
+            color: #0f172a;
+        }
+
+        .proof-file-size {
+            font-size: 0.8rem;
+            color: #64748b;
+            margin-top: 0.15rem;
+        }
+
+        .proof-file-btn .btn-arrow {
+            color: #94a3b8;
+            margin-left: auto;
+            transition: var(--transition);
+        }
+
+        .proof-file-btn:hover .btn-arrow {
+            color: var(--primary-color);
+            transform: translateX(3px);
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            margin-left: 0.65rem;
+            vertical-align: middle;
+        }
+
+        .status-pill-progress {
+            background: #ecfccb;
+            color: #3f6212;
+            border: 1px solid #bef264;
+        }
+
+        .status-pill-upcoming {
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+        }
+
+        .pending-proof-box {
+            background: #f8fafc;
+            border: 1.5px dashed #cbd5e1;
+            border-radius: 12px;
+            padding: 1.15rem 1.35rem;
+            color: #475569;
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+    <!-- Navigation-->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+        <a class="navbar-brand" href="index.html">
+            <span class="d-block d-lg-none fw-bold">Regis Japhet</span>
+            <div class="d-none d-lg-flex sidebar-profile">
+                <div class="sidebar-avatar">RJ</div>
+                <div class="sidebar-name">Regis Japhet</div>
+                <div class="sidebar-role">Compétence · Rapprocher</div>
+            </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav">
+                <li class="nav-section-label">Site</li>
+                <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="projets.html"><i class="fa-solid fa-layer-group"></i> Projets</a></li>
+
+                <li class="nav-section-label">Cette page</li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-1"><i class="fa-solid fa-1"></i> Niveau 1 (BUT 2 - S3)</a></li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-2"><i class="fa-solid fa-2"></i> Niveau 2 (S4 / BUT 3)</a></li>
+
+                <li class="nav-section-label">Compétences BUT</li>
+                <li class="nav-item"><a class="nav-link" href="administrer.html"><span class="sidebar-comp-dot" style="background: #f59e0b;"></span> Administrer</a></li>
+                <li class="nav-item"><a class="nav-link" href="connecter.html"><span class="sidebar-comp-dot" style="background: #2563eb;"></span> Connecter</a></li>
+                <li class="nav-item"><a class="nav-link" href="programmer.html"><span class="sidebar-comp-dot" style="background: #06b6d4;"></span> Programmer</a></li>
+                <li class="nav-item"><a class="nav-link active" href="rapprocher.html"><span class="sidebar-comp-dot" style="background: #ffffff;"></span> Rapprocher</a></li>
+                <li class="nav-item"><a class="nav-link" href="unifier.html"><span class="sidebar-comp-dot" style="background: #60a5fa;"></span> Unifier</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Content-->
+    <div class="container-fluid p-0">
+        <section class="resume-section">
+            <div class="resume-section-content">
+
+                <!-- Competence Header -->
+                <div class="competence-header">
+                    <h1>Rapprocher</h1>
+                    <p>
+                        <strong>Gérer les infrastructures et les services des réseaux opérateurs</strong> (Parcours ROM — Réseaux Opérateurs et Multimédia, <strong>à partir du S3 en BUT 2</strong>).
+                        Ce pôle vise la gestion des services d'un ensemble de clients entreprises d'un opérateur et le déploiement de nouvelles infrastructures fixes, mobiles et virtualisées.
+                    </p>
+                    <div class="row g-3 mt-1">
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-briefcase me-1"></i> Situations professionnelles</h6>
+                                <ul>
+                                    <li>Gestion des services d'un ensemble de clients entreprises d'un opérateur</li>
+                                    <li>Gestion du déploiement de nouvelles infrastructures</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-check-double me-1"></i> Composantes essentielles (CE)</h6>
+                                <ul>
+                                    <li><strong>CE4.01</strong> : en respectant les règles métiers et les délais</li>
+                                    <li><strong>CE4.02</strong> : en assurant une communication optimale avec le client</li>
+                                    <li><strong>CE4.03</strong> : en mettant en place des processus opérationnels de gestion d'incidents</li>
+                                    <li><strong>CE4.04</strong> : en pilotant les acteurs terrain</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Level Navigation -->
+                <div class="level-nav-pills">
+                    <a href="#niveau-1" class="level-pill"><i class="fa-solid fa-layer-group me-2"></i>Niveau 1 (BUT 2 · S3) : Infrastructures réseaux opérateurs</a>
+                    <a href="#niveau-2" class="level-pill"><i class="fa-solid fa-tower-cell me-2"></i>Niveau 2 (BUT 2 · S4 / BUT 3) : Services des opérateurs télécom</a>
+                </div>
+
+                <!-- AC Grid Showcase -->
+                <div class="ac-grid-container">
+                    <h3 class="mb-2 fw-bold" style="color: #0f172a;">Apprentissages Critiques (AC)</h3>
+                    <p class="text-muted mb-4">Cette compétence de spécialité (Parcours ROM) débute au <strong>semestre 3 (BUT 2)</strong>. Cliquez sur un apprentissage critique pour accéder directement à ses détails.</p>
+
+                    <!-- Niveau 1 -->
+                    <div class="level-heading" id="niveau-1">
+                        <span class="level-tag">Niveau 1 · BUT 2 (S3)</span>
+                        <h4>Gérer les infrastructures des réseaux opérateurs</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2401ROM')">
+                                <span class="ac-badge">AC24.01ROM</span>
+                                <h4>Administrer les réseaux d'accès fixes et mobiles</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2402ROM')">
+                                <span class="ac-badge">AC24.02ROM</span>
+                                <h4>Virtualiser des services réseaux</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2403ROM')">
+                                <span class="ac-badge">AC24.03ROM</span>
+                                <h4>Décrire/comprendre l'architecture et les offres des opérateurs</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2404ROM')">
+                                <span class="ac-badge">AC24.04ROM</span>
+                                <h4>Gérer le routage/commutation et les interconnexions</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2405ROM')">
+                                <span class="ac-badge">AC24.05ROM</span>
+                                <h4>Automatiser la gestion des équipements réseaux</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 2 -->
+                    <div class="level-heading mt-5" id="niveau-2">
+                        <span class="level-tag level-tag-secondary">Niveau 2 · BUT 2 (S4) / BUT 3</span>
+                        <h4>Administrer les services des opérateurs de télécommunications</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3401ROM')">
+                                <span class="ac-badge">AC34.01ROM</span>
+                                <h4>Administrer/superviser les infrastructures et les services télécom</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3402ROM')">
+                                <span class="ac-badge">AC34.02ROM</span>
+                                <h4>Administrer et déployer des fonctions réseaux virtualisées et programmer le réseau</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detailed sections -->
+                <h2 class="detail-section-title">Dossier de Preuves Détaillé</h2>
+                <div class="ac-details-list">
+
+                    <div class="level-heading">
+                        <span class="level-tag">Niveau 1 · BUT 2 (S3)</span>
+                        <h4>Gérer les infrastructures des réseaux opérateurs</h4>
+                    </div>
+
+                    <!-- AC24.01ROM -->
+                    <div class="ac-detail-card" id="AC2401ROM">
+                        <span class="detail-badge">AC24.01ROM</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Administrer les réseaux d'accès fixes et mobiles</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Déployer, configurer et maintenir les technologies d'accès opérateur (boucle locale optique FTTH/GPON, accès xDSL et réseaux mobiles cellulaires 4G/5G) afin d'assurer la connectivité des abonnés et des sites d'entreprises.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils &amp; Technologies visés</h6>
+                            <div class="tools-container">
+                                <span class="tool-tag">Réseaux d'accès fixes (FTTH / GPON)</span>
+                                <span class="tool-tag">Réseaux d'accès mobiles (4G / 5G)</span>
+                                <span class="tool-tag">Boucle locale &amp; Collecte</span>
+                                <span class="tool-tag">Gestion d'incidents opérateur</span>
+                            </div>
+                        </div>
+
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Les comptes-rendus de TP et SAÉ BUT 2 (parcours ROM) dédiés aux réseaux d'accès fixes et mobiles seront ajoutés ici au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <!-- AC24.02ROM -->
+                    <div class="ac-detail-card" id="AC2402ROM">
+                        <span class="detail-badge">AC24.02ROM</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Virtualiser des services réseaux</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Mettre en œuvre des architectures virtualisées et conteneurisées permettant d'héberger, d'isoler et de déployer avec agilité des services réseaux critiques (serveurs applicatifs, téléphonie, collecte IoT, supervision).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Bases acquises en S2 (Projet Pépinière — préparation S3)</h6>
+                            <p>Le projet Pépinière constitue une première mise en pratique concrète de la virtualisation de services réseaux : déploiement de 6 machines virtuelles sous <strong>VirtualBox</strong> (Windows Server 2016 AD/DNS/DHCP, Ubuntu Linux, serveur VoIP <strong>Asterisk</strong>, serveur LoRaWAN <strong>ChirpStack</strong>) et conteneurisation sous <strong>Docker</strong> des services <strong>TFTP</strong>, <strong>MQTT</strong>, base de données <strong>MySQL</strong> et application web <strong>Flask</strong>.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils &amp; Technologies</h6>
+                            <div class="tools-container">
+                                <span class="tool-tag">VirtualBox / Hyperviseurs</span>
+                                <span class="tool-tag">Docker &amp; Docker Compose</span>
+                                <span class="tool-tag">Services virtualisés (AD, Asterisk, ChirpStack)</span>
+                                <span class="tool-tag">TFTP / MQTT / Flask / MySQL</span>
+                            </div>
+                        </div>
+
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-success"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Virtualisation de 6 VMs (VirtualBox) et services réseaux conteneurisés sous Docker</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AC24.03ROM -->
+                    <div class="ac-detail-card" id="AC2403ROM">
+                        <span class="detail-badge">AC24.03ROM</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Décrire/comprendre l'architecture et les offres des opérateurs</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Comprendre l'organisation en couches des réseaux opérateurs (accès, agrégation/collecte, cœur de réseau), les relations d'interconnexion (peering, transit, AS) ainsi que les offres de services et SLA proposés aux entreprises.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils &amp; Technologies visés</h6>
+                            <div class="tools-container">
+                                <span class="tool-tag">Architecture accès / collecte / cœur</span>
+                                <span class="tool-tag">Offres entreprises &amp; SLA</span>
+                                <span class="tool-tag">Interconnexion opérateurs (AS / Peering)</span>
+                                <span class="tool-tag">MPLS / VPN Opérateur</span>
+                            </div>
+                        </div>
+
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Les dossiers d'étude et comptes-rendus BUT 2 consacrés aux architectures et offres opérateurs seront ajoutés ici.</span>
+                        </div>
+                    </div>
+
+                    <!-- AC24.04ROM -->
+                    <div class="ac-detail-card" id="AC2404ROM">
+                        <span class="detail-badge">AC24.04ROM</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Gérer le routage/commutation et les interconnexions</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Concevoir, configurer et administrer la commutation avancée, le routage inter-réseaux et les interconnexions WAN entre sites d'entreprises et réseaux opérateurs.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Bases acquises en S2 (Projet Pépinière &amp; TP Cisco — préparation S3)</h6>
+                            <p>Première mise en œuvre concrète via le projet Pépinière : commutation multi-VLAN (6 VLANs + <code>VLAN_INUTILE</code>), liaisons Trunk, agrégation redondante <strong>EtherChannel (LACP)</strong>, routage inter-VLAN sur routeur/switch L3, filtrage par <strong>ACL étendues</strong> et interconnexion vers le réseau mutualisé de la pépinière et Internet via <strong>NAT Overload</strong>.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils &amp; Technologies</h6>
+                            <div class="tools-container">
+                                <span class="tool-tag">Cisco IOS (Switchs &amp; Routeurs)</span>
+                                <span class="tool-tag">VLANs / Trunks / EtherChannel LACP</span>
+                                <span class="tool-tag">Routage inter-VLAN &amp; NAT Overload</span>
+                                <span class="tool-tag">Routage dynamique &amp; Interconnexions WAN</span>
+                            </div>
+                        </div>
+
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-success"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Commutation 6 VLANs, EtherChannel LACP, routage inter-VLAN, ACL et interconnexion WAN</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                            <div class="col-lg-6">
+                                <a href="CR/Write_up_3.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Write-up TP3 Routeurs Cisco</span>
+                                        <span class="proof-file-size">PDF | Adressage et interconnexion d'interfaces WAN série</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AC24.05ROM -->
+                    <div class="ac-detail-card" id="AC2405ROM">
+                        <span class="detail-badge">AC24.05ROM</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Automatiser la gestion des équipements réseaux</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Industrialiser la sauvegarde, le déploiement, le provisioning et l'administration d'équipements réseaux à l'aide de scripts, d'API et d'outils d'automatisation (Python, Ansible, Netmiko, TFTP).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Bases acquises en S2 (Projet Pépinière — préparation S3)</h6>
+                            <p>Déploiement d'un <strong>serveur TFTP</strong> conteneurisé permettant la sauvegarde et la restauration rapide des configurations des équipements Cisco (routeur et commutateurs) ainsi que le provisioning des téléphones IP, complété par l'écriture d'un <strong>script d'administration</strong> automatisant le démarrage, l'arrêt et la supervision des services Docker.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils &amp; Technologies</h6>
+                            <div class="tools-container">
+                                <span class="tool-tag">Serveur TFTP (Sauvegarde Cisco)</span>
+                                <span class="tool-tag">Scripts Python &amp; Bash</span>
+                                <span class="tool-tag">SSH &amp; Administration distante</span>
+                                <span class="tool-tag">Automatisation (Ansible / API à venir)</span>
+                            </div>
+                        </div>
+
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-success"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Sauvegarde/restauration Cisco via serveur TFTP, provisioning et script d'administration</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="level-heading mt-5">
+                        <span class="level-tag level-tag-secondary">Niveau 2 · BUT 2 (S4) / BUT 3</span>
+                        <h4>Administrer les services des opérateurs de télécommunications</h4>
+                    </div>
+
+                    <!-- AC34.01ROM -->
+                    <div class="ac-detail-card" id="AC3401ROM">
+                        <span class="detail-badge">AC34.01ROM</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-regular fa-clock"></i> À venir (S4 / BUT 3)</span>
+                        <h3>Administrer/superviser les infrastructures et les services télécom</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Mettre en place des outils de supervision, de métrologie et de gestion opérationnelle d'incidents pour garantir la disponibilité et la qualité des services opérateurs.</p>
+                        </div>
+
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-clock fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 2 (parcours ROM) — les preuves techniques seront intégrées à partir du S4 / BUT 3.</span>
+                        </div>
+                    </div>
+
+                    <!-- AC34.02ROM -->
+                    <div class="ac-detail-card" id="AC3402ROM">
+                        <span class="detail-badge">AC34.02ROM</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-regular fa-clock"></i> À venir (S4 / BUT 3)</span>
+                        <h3>Administrer et déployer des fonctions réseaux virtualisées et programmer le réseau</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Déployer des fonctions réseaux virtualisées (NFV), orchestrer des services opérateurs et programmer le comportement du réseau (SDN, API réseaux, automatisation avancée).</p>
+                        </div>
+
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-clock fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 2 (parcours ROM) — les preuves techniques seront intégrées à partir du S4 / BUT 3.</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Back button -->
+                <div class="mt-5 text-center">
+                    <a href="index.html#compétences" class="btn btn-dark btn-lg shadow-sm">
+                        <i class="fa-solid fa-arrow-left me-2"></i> Retour aux Compétences BUT
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function scrollToAC(acId) {
+            const targetElement = document.getElementById(acId);
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                targetElement.classList.remove('highlight-pulse');
+                void targetElement.offsetWidth;
+                targetElement.classList.add('highlight-pulse');
+                setTimeout(() => {
+                    targetElement.classList.remove('highlight-pulse');
+                }, 2500);
+            }
+        }
+    </script>
+</body>
+
+</html>

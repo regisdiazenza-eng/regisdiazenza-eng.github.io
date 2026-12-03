@@ -12772,23 +12772,41 @@ section.resume-section .resume-section-content {
   }
 }
 
-/* --- DÉBUT EFFET NÉON MENU --- */
+/* --- MENU LATERAL MODERNE (OVERRIDE GLOBAL) --- */
 #sideNav .navbar-nav .nav-item .nav-link.active {
   color: #ffffff !important;
-  /* Texte blanc pur */
-  text-shadow: 0 0 8px rgba(255, 255, 255, 0.8),
-    0 0 15px rgba(255, 255, 255, 0.5);
-  /* L'effet de brillance */
-  background-color: rgba(255, 255, 255, 0.15);
-  /* Fond légèrement éclairé */
-  border-left: 4px solid #fff;
-  /* La petite barre blanche à gauche */
-  padding-left: 1rem;
-  /* On décale le texte pour laisser la place à la barre */
+  text-shadow: none !important;
+  border-left: none !important;
   font-weight: 700;
-  /* On met en gras */
-  transition: all 0.3s ease;
-  /* Animation fluide */
+  transition: all 0.25s ease;
 }
 
-/* --- FIN EFFET NÉON MENU --- */
+@media (min-width: 992px) {
+  #sideNav {
+    overflow-y: auto;
+    justify-content: flex-start;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+  }
+
+  #sideNav .navbar-brand {
+    margin: 0 auto 0.25rem !important;
+    padding: 0.25rem 0.5rem !important;
+  }
+
+  #sideNav .navbar-collapse {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    flex-grow: 1 !important;
+    width: 100%;
+    margin-bottom: 0 !important;
+  }
+
+  #sideNav .navbar-collapse .navbar-nav .nav-item .nav-link {
+    display: flex !important;
+    align-items: center;
+  }
+}

@@ -1,353 +1,1452 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>Site web Personnel Professionnel Diazenza Mouanda Regis Japhet</title>
+    <meta name="description"
+        content="Portfolio professionnel de Regis Japhet Diazenza Mouanda, étudiant en BUT Réseaux et Télécommunications (Parcours ROM) à l'IUT de Béthune." />
+    <meta name="author" content="Regis Japhet Diazenza Mouanda" />
+    <title>Regis Japhet Diazenza Mouanda — Portfolio BUT Réseaux &amp; Télécommunications</title>
     <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
-    <!-- Font Awesome icons (free version)-->
+    <!-- Font Awesome icons -->
     <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-    <!-- Google fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet"
-        type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-    <!-- Core theme CSS (includes Bootstrap)-->
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <!-- Core theme CSS (includes Bootstrap) -->
     <link href="css/styles.css" rel="stylesheet" />
+
+    <style>
+        :root {
+            --ink-900: #0f172a;
+            --ink-700: #334155;
+            --ink-500: #64748b;
+            --surface: #ffffff;
+            --surface-muted: #f8fafc;
+            --border-subtle: #e2e8f0;
+            --brand-primary: #2563eb;
+            --brand-accent: #06b6d4;
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.06);
+            --shadow-hover: 0 18px 40px rgba(15, 23, 42, 0.11);
+            --transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--ink-700);
+            background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+        }
+
+        h1, h2, h3, h4, h5, h6, .subheading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            text-transform: none;
+            letter-spacing: -0.02em;
+        }
+
+        /* Modern Sidebar Navigation */
+        #sideNav {
+            background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 4px 0 24px rgba(15, 23, 42, 0.18);
+        }
+
+        .sidebar-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem 1.25rem;
+        }
+
+        .sidebar-avatar {
+            width: 78px;
+            height: 78px;
+            border-radius: 22px;
+            background: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.7rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 26px rgba(37, 99, 235, 0.35);
+            border: 3px solid rgba(255, 255, 255, 0.18);
+            margin-bottom: 0.9rem;
+        }
+
+        .sidebar-name {
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 1.02rem;
+            line-height: 1.3;
+        }
+
+        .sidebar-role {
+            color: #94a3b8;
+            font-size: 0.78rem;
+            font-weight: 500;
+            margin-top: 0.25rem;
+        }
+
+        #sideNav .navbar-nav {
+            width: 100%;
+            padding: 0 0.85rem;
+        }
+
+        #sideNav .nav-section-label {
+            color: #64748b;
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 0.85rem 0.75rem 0.35rem;
+            text-align: left;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link {
+            color: #cbd5e1;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: none;
+            letter-spacing: 0;
+            padding: 0.58rem 0.9rem;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            transition: var(--transition);
+            text-align: left;
+            margin-bottom: 0.18rem;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link i {
+            width: 18px;
+            text-align: center;
+            opacity: 0.85;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link:hover,
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            color: #ffffff;
+            background: rgba(37, 99, 235, 0.22);
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.9), rgba(6, 182, 212, 0.85));
+            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+        }
+
+        .sidebar-comp-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .sidebar-cv-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            width: calc(100% - 1.7rem);
+            margin: 1rem 0.85rem 0.25rem;
+            padding: 0.65rem 1rem;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: #ffffff;
+            font-size: 0.84rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .sidebar-cv-btn:hover {
+            background: #ffffff;
+            color: #0f172a;
+            text-decoration: none;
+        }
+
+        /* Section spacing & rhythm */
+        section.resume-section {
+            padding: 4.5rem 1.5rem !important;
+            max-width: 1180px;
+            margin: 0 auto;
+            min-height: auto;
+        }
+
+        @media (min-width: 992px) {
+            section.resume-section {
+                padding: 5rem 3.5rem !important;
+            }
+        }
+
+        .section-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(37, 99, 235, 0.1);
+            color: var(--brand-primary);
+            font-weight: 700;
+            font-size: 0.78rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.4rem 0.95rem;
+            border-radius: 999px;
+            margin-bottom: 1rem;
+        }
+
+        .section-heading {
+            font-size: clamp(1.9rem, 3vw, 2.5rem);
+            font-weight: 800;
+            color: var(--ink-900);
+            margin-bottom: 0.65rem;
+        }
+
+        .section-subtitle {
+            font-size: 1.05rem;
+            color: var(--ink-500);
+            max-width: 720px;
+            line-height: 1.65;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Hero / Accueil */
+        .hero-card {
+            background: radial-gradient(circle at top right, rgba(6, 182, 212, 0.12), transparent 45%),
+                radial-gradient(circle at bottom left, rgba(37, 99, 235, 0.1), transparent 50%),
+                #ffffff;
+            border: 1px solid var(--border-subtle);
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-soft);
+            position: relative;
+            overflow: hidden;
+        }
+
+        @media (min-width: 992px) {
+            .hero-card {
+                padding: 3.5rem;
+            }
+        }
+
+        .hero-status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            color: #1d4ed8;
+            font-weight: 600;
+            font-size: 0.84rem;
+            padding: 0.45rem 1rem;
+            border-radius: 999px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #16a34a;
+            box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.2);
+        }
+
+        .hero-title {
+            font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+            font-weight: 800;
+            line-height: 1.12;
+            color: var(--ink-900);
+            margin-bottom: 1rem;
+        }
+
+        .hero-title-accent {
+            background: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem 1.5rem;
+            font-size: 0.94rem;
+            color: var(--ink-500);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-meta a {
+            color: var(--brand-primary);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .hero-meta a:hover {
+            text-decoration: underline;
+        }
+
+        .hero-lead {
+            font-size: 1.12rem;
+            line-height: 1.75;
+            color: var(--ink-700);
+            max-width: 780px;
+            margin-bottom: 2rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.85rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn-hero-primary {
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: #ffffff;
+            border: none;
+            font-weight: 600;
+            padding: 0.8rem 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 22px rgba(37, 99, 235, 0.25);
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .btn-hero-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 28px rgba(37, 99, 235, 0.34);
+            color: #ffffff;
+        }
+
+        .btn-hero-secondary {
+            background: #0f172a;
+            color: #ffffff;
+            border: none;
+            font-weight: 600;
+            padding: 0.8rem 1.4rem;
+            border-radius: 12px;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .btn-hero-secondary:hover {
+            background: #1e293b;
+            transform: translateY(-2px);
+            color: #ffffff;
+        }
+
+        .btn-hero-outline {
+            background: #ffffff;
+            color: var(--ink-900);
+            border: 1.5px solid #cbd5e1;
+            font-weight: 600;
+            padding: 0.8rem 1.4rem;
+            border-radius: 12px;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .btn-hero-outline:hover {
+            border-color: var(--brand-primary);
+            color: var(--brand-primary);
+            background: #eff6ff;
+            transform: translateY(-2px);
+        }
+
+        .social-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            margin-bottom: 2.25rem;
+        }
+
+        .social-pill {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: #f1f5f9;
+            color: var(--ink-700);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            text-decoration: none;
+            border: 1px solid var(--border-subtle);
+            transition: var(--transition);
+        }
+
+        .social-pill:hover {
+            background: var(--brand-primary);
+            color: #ffffff;
+            border-color: var(--brand-primary);
+            transform: translateY(-3px);
+        }
+
+        .hero-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 1rem;
+            padding-top: 1.75rem;
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .hero-terminal-card {
+            background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-radius: 18px;
+            overflow: hidden;
+            color: #e2e8f0;
+            box-shadow: 0 18px 36px rgba(15, 23, 42, 0.2);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .terminal-bar {
+            background: rgba(15, 23, 42, 0.75);
+            padding: 0.75rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+        }
+
+        .terminal-dots {
+            display: flex;
+            gap: 0.4rem;
+        }
+
+        .terminal-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+
+        .terminal-title {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.74rem;
+            color: #94a3b8;
+        }
+
+        .terminal-body {
+            padding: 1.25rem;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.82rem;
+            line-height: 1.7;
+            flex-grow: 1;
+        }
+
+        .term-cmd {
+            color: #38bdf8;
+            font-weight: 700;
+            margin-bottom: 0.65rem;
+        }
+
+        .term-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding: 0.35rem 0;
+            border-bottom: 1px dashed rgba(148, 163, 184, 0.16);
+        }
+
+        .term-row:last-child {
+            border-bottom: none;
+        }
+
+        .term-key {
+            color: #94a3b8;
+        }
+
+        .term-val {
+            color: #f8fafc;
+            font-weight: 600;
+            text-align: right;
+        }
+
+        .term-badge-ok {
+            color: #4ade80;
+            font-weight: 700;
+        }
+
+        .highlight-item {
+            background: var(--surface-muted);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 1.1rem 1.25rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .highlight-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: rgba(37, 99, 235, 0.1);
+            color: var(--brand-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 1.05rem;
+        }
+
+        .highlight-value {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.02rem;
+            color: var(--ink-900);
+            margin-bottom: 0.15rem;
+        }
+
+        .highlight-label {
+            font-size: 0.83rem;
+            color: var(--ink-500);
+            line-height: 1.4;
+        }
+
+        /* CV Section Cards */
+        .cv-panel {
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 1.75rem;
+        }
+
+        .cv-timeline-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .date-pill {
+            background: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            font-weight: 700;
+            font-size: 0.82rem;
+            padding: 0.35rem 0.85rem;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        .domain-mini-card {
+            background: var(--surface-muted);
+            border: 1px solid var(--border-subtle);
+            border-left: 4px solid var(--brand-primary);
+            border-radius: 12px;
+            padding: 1.15rem 1.25rem;
+            height: 100%;
+        }
+
+        .domain-mini-card h6 {
+            font-weight: 800;
+            color: var(--ink-900);
+            margin-bottom: 0.45rem;
+            font-size: 0.96rem;
+        }
+
+        .domain-mini-card p {
+            margin-bottom: 0;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: var(--ink-700);
+        }
+
+        .skill-group-card {
+            background: var(--surface-muted);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 1.25rem;
+            height: 100%;
+        }
+
+        .skill-group-card h6 {
+            font-weight: 800;
+            font-size: 0.88rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--ink-900);
+            margin-bottom: 0.8rem;
+        }
+
+        .tech-pill {
+            display: inline-block;
+            background: #ffffff;
+            color: var(--ink-700);
+            border: 1px solid var(--border-subtle);
+            border-radius: 999px;
+            padding: 0.3rem 0.75rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin: 0.18rem;
+        }
+
+        .cert-card {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: var(--surface-muted);
+            border: 1.5px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 1.1rem 1.25rem;
+            text-decoration: none;
+            color: var(--ink-900);
+            transition: var(--transition);
+            height: 100%;
+        }
+
+        .cert-card:hover {
+            border-color: var(--brand-primary);
+            background: #ffffff;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-soft);
+            color: var(--ink-900);
+            text-decoration: none;
+        }
+
+        .cert-icon-box {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            overflow: hidden;
+            padding: 4px;
+        }
+
+        .cert-icon-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        /* Competency Cards */
+        .comp-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+            border-top: 4px solid var(--card-accent, #2563eb);
+            border-radius: var(--radius-lg);
+            padding: 1.75rem;
+            box-shadow: var(--shadow-soft);
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        .comp-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--card-accent, #2563eb);
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .comp-card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.1rem;
+        }
+
+        .comp-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background: var(--card-accent-bg, rgba(37, 99, 235, 0.1));
+            color: var(--card-accent, #2563eb);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+        }
+
+        .comp-meta-badge {
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 0.3rem 0.75rem;
+            border-radius: 999px;
+            background: var(--card-accent-bg, rgba(37, 99, 235, 0.1));
+            color: var(--card-accent, #2563eb);
+        }
+
+        .comp-card h3 {
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: var(--ink-900);
+            margin-bottom: 0.25rem;
+        }
+
+        .comp-card-subtitle {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--card-accent, #2563eb);
+            margin-bottom: 0.75rem;
+        }
+
+        .comp-card p {
+            font-size: 0.92rem;
+            line-height: 1.6;
+            color: var(--ink-500);
+            margin-bottom: 1.25rem;
+            flex-grow: 1;
+        }
+
+        .comp-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 1rem;
+            border-top: 1px solid #f1f5f9;
+            font-weight: 700;
+            font-size: 0.88rem;
+            color: var(--card-accent, #2563eb);
+        }
+
+        .comp-card:hover .comp-card-footer i {
+            transform: translateX(5px);
+        }
+
+        .comp-card-footer i {
+            transition: var(--transition);
+        }
+
+        .portfolio-banner {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            border-radius: 20px;
+            padding: 2.25rem;
+            margin-top: 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            box-shadow: 0 18px 36px rgba(15, 23, 42, 0.16);
+        }
+
+        .portfolio-banner h4 {
+            color: #ffffff;
+            font-weight: 800;
+            margin-bottom: 0.4rem;
+        }
+
+        .portfolio-banner p {
+            color: #cbd5e1;
+            margin-bottom: 0;
+            max-width: 600px;
+            font-size: 0.95rem;
+        }
+
+        .site-footer {
+            background: #ffffff;
+            border-top: 1px solid var(--border-subtle);
+            padding: 2.5rem 1.5rem;
+            color: var(--ink-500);
+            font-size: 0.88rem;
+        }
+    </style>
 </head>
 
 <body id="page-top">
-    <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
         <a class="navbar-brand js-scroll-trigger" href="#page-top">
-            <span class="d-block d-lg-none">Regis Japhet Diazenza Mouanda</span>
-
+            <span class="d-block d-lg-none fw-bold">Regis Japhet Diazenza Mouanda</span>
+            <div class="d-none d-lg-flex sidebar-profile">
+                <div class="sidebar-avatar">RJ</div>
+                <div class="sidebar-name">Regis Japhet<br />Diazenza Mouanda</div>
+                <div class="sidebar-role">BUT R&amp;T · Parcours ROM</div>
+            </div>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span
-                class="navbar-toggler-icon"></span></button>
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#accueil">Accueil</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#cv">CV</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#compétences">Compétences</a></li>
+                <li class="nav-section-label">Navigation</li>
+                <li class="nav-item">
+                    <a class="nav-link js-scroll-trigger" href="#accueil">
+                        <i class="fa-solid fa-house"></i> Accueil
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link js-scroll-trigger" href="#cv">
+                        <i class="fa-solid fa-file-lines"></i> CV &amp; Parcours
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link js-scroll-trigger" href="#compétences">
+                        <i class="fa-solid fa-graduation-cap"></i> Compétences BUT
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="projets.html">
+                        <i class="fa-solid fa-layer-group"></i> Projets
+                    </a>
+                </li>
 
+                <li class="nav-section-label">Dossiers de compétences</li>
+                <li class="nav-item">
+                    <a class="nav-link" href="administrer.html">
+                        <span class="sidebar-comp-dot" style="background: #f59e0b;"></span> Administrer
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="connecter.html">
+                        <span class="sidebar-comp-dot" style="background: #2563eb;"></span> Connecter
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="programmer.html">
+                        <span class="sidebar-comp-dot" style="background: #06b6d4;"></span> Programmer
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="rapprocher.html">
+                        <span class="sidebar-comp-dot" style="background: #65a30d;"></span> Rapprocher
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="unifier.html">
+                        <span class="sidebar-comp-dot" style="background: #60a5fa;"></span> Unifier
+                    </a>
+                </li>
             </ul>
+            <a href="assets/CV_DIAZENZA%20MOUANDA%20Regis%20Japhet_res.pdf" class="sidebar-cv-btn" target="_blank">
+                <i class="fa-solid fa-download"></i> Télécharger mon CV
+            </a>
         </div>
     </nav>
-    <!-- Page Content-->
+
+    <!-- Page Content -->
     <div class="container-fluid p-0">
-        <!-- Accueil-->
+
+        <!-- Accueil -->
         <section class="resume-section" id="accueil">
             <div class="resume-section-content">
-                <h1 class="mb-0">
-                    Regis Japhet
-                    <span class="text-primary">Diazenza Mouanda</span>
-                </h1>
-                <div class="subheading mb-5">
+                <div class="hero-card">
+                    <div class="row g-4 align-items-center mb-4">
+                        <div class="col-xl-8">
+                            <div class="hero-status-pill">
+                                <span class="hero-status-dot"></span>
+                                BUT Réseaux &amp; Télécommunications · Parcours ROM · IUT de Béthune
+                            </div>
 
-                    <a href="mailto:regisdiazenza@gmail.com">regisdiazenza@gmail.com</a>
-                </div>
-                <p class="lead mb-5">Je suis un étudiant en Bachelor Universitaire de Technologie en première année de
-                    Réseaux informatiques et Télécommunications à l'Université d'Artois, précisement à l'IUT de Béthune.
-                </p>
-                <div class="social-icons">
-                    <a class="social-icon" href="https://www.linkedin.com/in/regis-japhet-diazenza-mouanda-170147399"
-                        target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                    <a class="social-icon" href="https://github.com/regisdiazenza-eng" target="_blank"><i
-                            class="fab fa-github"></i></a>
-                    <a class="social-icon" href="https://x.com/Regis_Diazenza" target="_blank"><i
-                            class="fab fa-twitter"></i>></a>
-                    <a class="social-icon" href="https://www.facebook.com/share/16fPupbRs3/" target="_blank"><i
-                            class="fab fa-facebook-f"></i></a>
-                </div>
-                <div class="mt-4">
-                    <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal"
-                        data-bs-target="#enSavoirPlusModal">
-                        <i class="fa-solid fa-user-graduate me-2"></i>En savoir plus sur moi
-                    </button>
-                </div>
+                            <h1 class="hero-title">
+                                Regis Japhet<br />
+                                <span class="hero-title-accent">Diazenza Mouanda</span>
+                            </h1>
 
+                            <div class="hero-meta">
+                                <span><i class="fa-solid fa-envelope me-1 text-primary"></i>
+                                    <a href="mailto:regisdiazenza@gmail.com">regisdiazenza@gmail.com</a></span>
+                                <span><i class="fa-solid fa-location-dot me-1 text-primary"></i> IUT de Béthune — Université d'Artois</span>
+                                <span><i class="fa-solid fa-car me-1 text-primary"></i> Permis B</span>
+                            </div>
+
+                            <p class="hero-lead">
+                                Étudiant en <strong>Bachelor Universitaire de Technologie en Réseaux et Télécommunications</strong>
+                                (parcours <strong>Réseaux Opérateurs et Multimédia</strong>) à l'IUT de Béthune.
+                                Je conçois, déploie et sécurise des infrastructures réseau complètes — de la commutation Cisco
+                                et l'administration système (Windows Server, Linux, Docker) jusqu'à la téléphonie sur IP (Asterisk),
+                                l'IoT LoRaWAN et l'automatisation en Python.
+                            </p>
+
+                            <div class="hero-actions">
+                                <a href="#compétences" class="btn-hero-primary">
+                                    <i class="fa-solid fa-compass"></i> Explorer mes compétences
+                                </a>
+                                <button type="button" class="btn-hero-secondary" data-bs-toggle="modal"
+                                    data-bs-target="#enSavoirPlusModal">
+                                    <i class="fa-solid fa-user-graduate"></i> En savoir plus sur moi
+                                </button>
+                                <a href="assets/CV_DIAZENZA%20MOUANDA%20Regis%20Japhet_res.pdf" class="btn-hero-outline"
+                                    target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger"></i> Télécharger mon CV
+                                </a>
+                            </div>
+
+                            <div class="social-row mb-0">
+                                <a class="social-pill"
+                                    href="https://www.linkedin.com/in/regis-japhet-diazenza-mouanda-170147399" target="_blank"
+                                    aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="social-pill" href="https://github.com/regisdiazenza-eng" target="_blank"
+                                    aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+                                <a class="social-pill" href="https://x.com/Regis_Diazenza" target="_blank"
+                                    aria-label="X / Twitter" title="X / Twitter"><i class="fab fa-twitter"></i></a>
+                                <a class="social-pill" href="https://www.facebook.com/share/16fPupbRs3/" target="_blank"
+                                    aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="col-xl-4">
+                            <div class="hero-terminal-card">
+                                <div class="terminal-bar">
+                                    <div class="terminal-dots">
+                                        <span class="terminal-dot" style="background: #ef4444;"></span>
+                                        <span class="terminal-dot" style="background: #f59e0b;"></span>
+                                        <span class="terminal-dot" style="background: #22c55e;"></span>
+                                    </div>
+                                    <span class="terminal-title">regis@iut-bethune:~</span>
+                                </div>
+                                <div class="terminal-body">
+                                    <div class="term-cmd">$ netprofile --summary</div>
+                                    <div class="term-row">
+                                        <span class="term-key">Formation</span>
+                                        <span class="term-val">BUT R&amp;T (ROM)</span>
+                                    </div>
+                                    <div class="term-row">
+                                        <span class="term-key">Réseaux</span>
+                                        <span class="term-val">Cisco · VLAN · ACL</span>
+                                    </div>
+                                    <div class="term-row">
+                                        <span class="term-key">Systèmes</span>
+                                        <span class="term-val">AD · Linux · Docker</span>
+                                    </div>
+                                    <div class="term-row">
+                                        <span class="term-key">Télécoms</span>
+                                        <span class="term-val">ToIP · LoRaWAN</span>
+                                    </div>
+                                    <div class="term-row">
+                                        <span class="term-key">Scripts</span>
+                                        <span class="term-val">Python · Flask · SQL</span>
+                                    </div>
+                                    <div class="term-row">
+                                        <span class="term-key">Statut</span>
+                                        <span class="term-badge-ok">● Disponible</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                            <div>
+                                <div class="highlight-value">5 compétences · 61 AC</div>
+                                <div class="highlight-label">Tronc commun &amp; spécialité ROM documentés avec preuves réelles.</div>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-building-shield"></i></div>
+                            <div>
+                                <div class="highlight-value">Projet Pépinière</div>
+                                <div class="highlight-label">Infrastructure d'entreprise complète : Cisco, AD, ToIP, IoT &amp; Docker.</div>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <div>
+                                <div class="highlight-value">4 Certifications</div>
+                                <div class="highlight-label">Attestations officielles Cisco Networking Academy et ANSSI.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
+
         <hr class="m-0" />
-        <!-- Curriculum Vitae-->
+
+        <!-- Curriculum Vitae -->
         <section class="resume-section" id="cv">
             <div class="resume-section-content">
-                <h2 class="mb-5">CV</h2>
-                <p>
-                    <a href="assets/CV_DIAZENZA MOUANDA Regis Japhet_res.pdf"
-                        class="btn btn-sm btn-outline-primary text-dark text-start" target="_blank">
-                        <strong><em> Télécharger mon CV</em></strong>
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                    <div>
+                        <span class="section-eyebrow"><i class="fa-solid fa-id-card"></i> Curriculum Vitae</span>
+                        <h2 class="section-heading mb-1">Parcours &amp; Qualifications</h2>
+                        <p class="text-muted mb-0">Formation universitaire, socle technique et certifications obtenues.</p>
+                    </div>
+                    <a href="assets/CV_DIAZENZA%20MOUANDA%20Regis%20Japhet_res.pdf" class="btn-hero-primary"
+                        target="_blank">
+                        <i class="fa-solid fa-file-arrow-down"></i> Télécharger mon CV (PDF)
                     </a>
-                </p>
-                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Formations</h3>
-                        <h4 class="mb-0">IUT de Béthune - Université d'Artois</h4>
-                        <h4>Bachelor Universitaire de Technologie en Réseaux et Télécommunications</h4>
-                        <h5>Compétences acquises pendant la formation</h5>
-                        <div class="subheading mb-3">Administration des réseaux et de l'Internet</div>
-                        <p>Ce cursus me forme à devenir un expert de l'infrastructure numérique en combinant la maîtrise
-                            théorique des réseaux (protocoles, architecture et mathématiques du signal) avec des
-                            compétences techniques opérationnelles sur les équipements actifs et les systèmes
-                            d'exploitation. Au-delà de la configuration matérielle (switchs et routeurs), l'accent est
-                            mis sur la cybersécurité et la gestion de projet, tout en intégrant des compétences
-                            transverses comme l'anglais technique, indispensables pour administrer et sécuriser les
-                            réseaux modernes de manière professionnelle.</p>
-                        <div class="subheading mb-3">Connexion des entreprises et des usagers</div>
-                        <p>Spécialisé dans la connexion des entreprises et des usagers, ce pôle de compétences certifie
-                            une expertise technique dans le déploiement d'infrastructures de communication et la
-                            maîtrise des supports de transmission. Il valide une forte capacité d'analyse en ingénierie
-                            du signal et des transmissions, appuyée par des bases solides en électronique analogique et
-                            en architecture des systèmes numériques. Cette formation garantit l'aptitude à concevoir et
-                            à mettre en œuvre des dispositifs de transmission concrets tout en intégrant des compétences
-                            en gestion de projet et en communication technique.</p>
-                        <div class="subheading mb-3">Création des outils et applications informatiques pour les Réseaux
-                            et Télécommunications</div>
-                        <p>Apprenti technicien en Réseaux et Télécommunications, ce pôle de compétences valide
-                            l'acquisition des bases fondamentales en programmation et une excellente maîtrise des
-                            systèmes d’exploitation. Cette formation permet de s'initier au développement d'applications
-                            simples, à la découverte des technologies Web(HTML/CSS) et au traitement de données pour
-                            répondre aux besoins des infrastructures réseau. Elle atteste d'une capacité à comprendre
-                            l’architecture des systèmes numériques et à participer à la création d'outils informatiques
-                            dans le cadre de projets concrets.</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">2025 - Présent</span></div>
                 </div>
 
-                <div class="d-flex flex-column flex-md-row justify-content-between">
-                    <div class="flex-grow-1">
-                        <h4 class="mb-0">Lycée Cours Sainte-Rita</h4>
-
-                        <div class="subheading mb-3">Baccalauréat Scientifique (Série C)</div>
-                        <p>Spécialité Mathématiques et Sciences Physiques.</p>
-                        <p class="text-muted">République du Congo</p>
+                <!-- Formation 1 : BUT R&T -->
+                <div class="cv-panel">
+                    <div class="cv-timeline-header">
+                        <div>
+                            <h3 class="fw-bold mb-1" style="color: var(--ink-900); font-size: 1.35rem;">
+                                BUT Réseaux et Télécommunications — Parcours ROM
+                            </h3>
+                            <div class="text-primary fw-semibold">
+                                <i class="fa-solid fa-university me-1"></i> IUT de Béthune — Université d'Artois
+                            </div>
+                        </div>
+                        <span class="date-pill"><i class="fa-regular fa-calendar me-1"></i> 2025 – Présent</span>
                     </div>
-                    <div class="flex-shrink-0"><span class="text-primary">Obtenu en 2024</span></div>
+                    <p class="mb-4" style="line-height: 1.7;">
+                        Formation professionnalisante combinant ingénierie des réseaux informatiques, systèmes
+                        d'exploitation, télécommunications, cybersécurité et développement d'outils d'automatisation.
+                        En 2<sup>e</sup> année, ma spécialisation en parcours <strong>Réseaux Opérateurs et Multimédia
+                        (ROM)</strong> m'oriente vers les infrastructures d'opérateurs et les communications unifiées.
+                    </p>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="domain-mini-card" style="border-left-color: #f59e0b;">
+                                <h6><i class="fa-solid fa-server me-2 text-warning"></i>Administrer les réseaux et l'Internet</h6>
+                                <p>Configuration d'équipements actifs Cisco (VLANs, Trunks, STP, EtherChannel, NAT, ACL),
+                                    administration Windows Server (Active Directory, DNS, DHCP, GPO), Linux et services
+                                    conteneurisés Docker.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="domain-mini-card" style="border-left-color: #2563eb;">
+                                <h6><i class="fa-solid fa-network-wired me-2 text-primary"></i>Connecter les entreprises et les usagers</h6>
+                                <p>Analyse et caractérisation de signaux (oscilloscope, SDRSharp, GSP-730), déploiement de
+                                    supports cuivre/optique et sans fil IoT LoRaWAN, téléphonie sur IP et communication
+                                    technique en français et en anglais.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="domain-mini-card" style="border-left-color: #06b6d4;">
+                                <h6><i class="fa-solid fa-code me-2 text-info"></i>Créer des outils informatiques pour les R&amp;T</h6>
+                                <p>Développement de scripts Python d'automatisation et de sécurité réseau (Scapy, MQTT,
+                                    scraping), conception d'applications web (HTML5/CSS3, Flask), gestion de bases de données
+                                    SQL (PostgreSQL, MySQL) et versionnage Git.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="domain-mini-card" style="border-left-color: #65a30d;">
+                                <h6><i class="fa-solid fa-tower-broadcast me-2 text-success"></i>Rapprocher &amp; Unifier (Parcours ROM)</h6>
+                                <p>Gestion des infrastructures et services des réseaux opérateurs (accès fixes/mobiles,
+                                    virtualisation, interconnexions) et déploiement des communications unifiées (ToIP
+                                    Asterisk, trunks SIP, politiques de QoS et services multimédias).</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
+                <!-- Formation 2 : Bac -->
+                <div class="cv-panel">
+                    <div class="cv-timeline-header mb-2">
+                        <div>
+                            <h3 class="fw-bold mb-1" style="color: var(--ink-900); font-size: 1.25rem;">
+                                Baccalauréat Scientifique — Série C
+                            </h3>
+                            <div class="text-muted fw-semibold">
+                                <i class="fa-solid fa-school me-1"></i> Lycée Cours Sainte-Rita · République du Congo
+                            </div>
+                        </div>
+                        <span class="date-pill"><i class="fa-solid fa-award me-1"></i> Obtenu en 2024 · Mention Assez Bien</span>
+                    </div>
+                    <p class="mb-0" style="line-height: 1.65;">
+                        Spécialité <strong>Mathématiques et Sciences Physiques</strong> — un socle scientifique rigoureux
+                        directement mobilisé en traitement du signal, électronique et modélisation des transmissions.
+                    </p>
+                </div>
+
+                <!-- Compétences Techniques -->
+                <div class="cv-panel">
+                    <h4 class="fw-bold mb-3" style="color: var(--ink-900);">
+                        <i class="fa-solid fa-screwdriver-wrench text-primary me-2"></i>Environnement Technique
+                    </h4>
+                    <div class="row g-3">
+                        <div class="col-md-6 col-lg-3">
+                            <div class="skill-group-card">
+                                <h6>Réseaux &amp; Sécurité</h6>
+                                <span class="tech-pill">Cisco IOS</span>
+                                <span class="tech-pill">VLAN / 802.1Q</span>
+                                <span class="tech-pill">STP / LACP</span>
+                                <span class="tech-pill">NAT / ACL</span>
+                                <span class="tech-pill">SSH / iptables</span>
+                                <span class="tech-pill">Wireshark</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="skill-group-card">
+                                <h6>Systèmes &amp; Virtu</h6>
+                                <span class="tech-pill">Linux (Ubuntu)</span>
+                                <span class="tech-pill">Windows Server</span>
+                                <span class="tech-pill">Active Directory</span>
+                                <span class="tech-pill">DNS / DHCP / GPO</span>
+                                <span class="tech-pill">VirtualBox / ESXi</span>
+                                <span class="tech-pill">Docker</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="skill-group-card">
+                                <h6>Télécoms &amp; IoT</h6>
+                                <span class="tech-pill">ToIP Asterisk</span>
+                                <span class="tech-pill">SIP / QoS</span>
+                                <span class="tech-pill">LoRa / LoRaWAN</span>
+                                <span class="tech-pill">ChirpStack / MQTT</span>
+                                <span class="tech-pill">SDRSharp / GSP-730</span>
+                                <span class="tech-pill">Matlab / Simulink</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="skill-group-card">
+                                <h6>Dev &amp; Données</h6>
+                                <span class="tech-pill">Python / Scapy</span>
+                                <span class="tech-pill">Flask / SQLAlchemy</span>
+                                <span class="tech-pill">HTML5 / CSS3</span>
+                                <span class="tech-pill">Bootstrap</span>
+                                <span class="tech-pill">PostgreSQL / MySQL</span>
+                                <span class="tech-pill">Git / GitHub / GitLab</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="cv-panel mb-0">
+                    <h4 class="fw-bold mb-1" style="color: var(--ink-900);">
+                        <i class="fa-solid fa-certificate text-warning me-2"></i>Certifications &amp; Attestations
+                    </h4>
+                    <p class="text-muted small mb-3">Cliquez sur une certification pour ouvrir le certificat officiel au format PDF.</p>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <a href="assets/Certificats%20et%20badges/cZGhoHKzPUCC9byQxNCBS14XzW12Gd5sNJ0M8SXb8VEGwJ9KbruaonFKfQ5i_142740_11102025.pdf"
+                                class="cert-card" target="_blank">
+                                <div class="cert-icon-box">
+                                    <i class="fa-solid fa-shield-halved text-primary fa-lg"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <div class="fw-bold">MOOC SecNumAcadémie</div>
+                                    <div class="small text-muted">ANSSI · Sensibilisation &amp; sécurité des systèmes d'information</div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-muted"></i>
+                            </a>
+                        </div>
+                        <div class="col-md-6">
+                            <a href="assets/Certificats%20et%20badges/Cisco/Networking_Basics_certificate_regisjaphet_diazenzamouanda-ens-univ-artois-fr_912b9b5d-dfee-40d8-9eb9-29f71c5f53ef.pdf"
+                                class="cert-card" target="_blank">
+                                <div class="cert-icon-box">
+                                    <img src="assets/Certificats%20et%20badges/Cisco/networking-basics.png"
+                                        alt="Badge Cisco Networking Basics" />
+                                </div>
+                                <div class="flex-grow-1">
+                                    <div class="fw-bold">Cisco Networking Basics</div>
+                                    <div class="small text-muted">Cisco Networking Academy · Notions fondamentales des réseaux</div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-muted"></i>
+                            </a>
+                        </div>
+                        <div class="col-md-6">
+                            <a href="assets/Certificats%20et%20badges/Cisco/Introduction_to_Cybersecurity_certificate_regisdiazenza-gmail-com_740824be-0025-4bb4-b81a-155dcd00f792.pdf"
+                                class="cert-card" target="_blank">
+                                <div class="cert-icon-box">
+                                    <img src="assets/Certificats%20et%20badges/Cisco/I2CS__1_.png"
+                                        alt="Badge Cisco Introduction to Cybersecurity" />
+                                </div>
+                                <div class="flex-grow-1">
+                                    <div class="fw-bold">Cisco Introduction to Cybersecurity</div>
+                                    <div class="small text-muted">Cisco Networking Academy · Menaces, défense et bonnes pratiques</div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-muted"></i>
+                            </a>
+                        </div>
+                        <div class="col-md-6">
+                            <a href="assets/Certificats%20et%20badges/Cisco/Getting_Started_with_Cisco_Packet_Tracer_certificate_regisjaphet_diazenzamouanda-ens-univ-artois-fr_0ef5438f-08d8-4d3b-babc-41806cbfb05d.pdf"
+                                class="cert-card" target="_blank">
+                                <div class="cert-icon-box">
+                                    <i class="fa-solid fa-network-wired text-info fa-lg"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <div class="fw-bold">Getting Started with Cisco Packet Tracer</div>
+                                    <div class="small text-muted">Cisco Networking Academy · Simulation et maquettage réseau</div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-muted"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
+
         <hr class="m-0" />
-        <!-- Compétences-->
+
+        <!-- Compétences -->
         <section class="resume-section" id="compétences">
             <div class="resume-section-content">
-                <h2 class="mb-5">Compétences BUT R&T</h2>
-                <div class="subheading mb-3">Mes domaines d'expertise</div>
+                <span class="section-eyebrow"><i class="fa-solid fa-graduation-cap"></i> Référentiel Officiel BUT R&amp;T</span>
+                <h2 class="section-heading">Mes Compétences BUT R&amp;T</h2>
+                <p class="section-subtitle">
+                    Découvrez mon dossier complet de compétences articulé autour des <strong>3 compétences du tronc commun</strong>
+                    et des <strong>2 compétences de spécialité du parcours ROM</strong> (à partir du S3). Chaque carte ouvre le
+                    détail des Apprentissages Critiques (AC) accompagnés de comptes-rendus, captures et projets réels.
+                </p>
 
-                <div class="row">
-
-                    <div class="col-lg-6 mb-4">
-                        <div class="card h-60 border-start border-3 border-warning shadow-sm">
-                            <div class="card-body">
-
-                                <div class="d-grid gap-2">
-
-                                    <a href="administrer.html"
-                                        class="btn btn-sm btn-outline-warning text-dark text-start">
-
-                                        <h4 class="card-title text-warning">
-                                            <i class="fa-solid fa-server me-2"></i> ADMINISTRER
-                                        </h4>
-                                    </a>
-                                </div>
+                <div class="row g-4">
+                    <!-- Administrer -->
+                    <div class="col-md-6 col-xl-4">
+                        <a href="administrer.html" class="comp-card"
+                            style="--card-accent: #d97706; --card-accent-bg: rgba(245, 158, 11, 0.12);">
+                            <div class="comp-card-top">
+                                <div class="comp-icon"><i class="fa-solid fa-server"></i></div>
+                                <span class="comp-meta-badge">S1 · S2 · S3 · 18 AC</span>
                             </div>
-                        </div>
+                            <h3>ADMINISTRER</h3>
+                            <div class="comp-card-subtitle">Administrer les réseaux et l'Internet</div>
+                            <p>Commutation &amp; routage Cisco (VLAN, Trunk, STP, EtherChannel, ACL), administration Windows
+                                Server (AD, DNS, DHCP, GPO), Linux, Docker et diagnostic réseau.</p>
+                            <div class="comp-card-footer">
+                                <span>Voir les AC &amp; preuves</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </a>
                     </div>
 
-                    <div class="col-lg-6 mb-4">
-                        <div class="card h-60 border-start border-3 border-primary shadow-sm">
-                            <div class="card-body">
-
-                                <div class="d-grid gap-2">
-                                    <a href="connecter.html"
-                                        class="btn btn-sm btn-outline-primary text-dark text-black-50 w-100">
-
-                                        <h4 class="card-title text-primary text-center">
-                                            <i class="fa-solid fa-network-wired me-2"></i> CONNECTER
-                                        </h4>
-
-                                    </a>
-                                </div>
+                    <!-- Connecter -->
+                    <div class="col-md-6 col-xl-4">
+                        <a href="connecter.html" class="comp-card"
+                            style="--card-accent: #2563eb; --card-accent-bg: rgba(37, 99, 235, 0.11);">
+                            <div class="comp-card-top">
+                                <div class="comp-icon"><i class="fa-solid fa-network-wired"></i></div>
+                                <span class="comp-meta-badge">S1 · S2 · S3 · 15 AC</span>
                             </div>
-                        </div>
+                            <h3>CONNECTER</h3>
+                            <div class="comp-card-subtitle">Connecter les entreprises et les usagers</div>
+                            <p>Mesure et analyse de signaux (oscilloscope, SDRSharp, GSP-730), transmissions guidées &amp;
+                                LoRaWAN, déploiement physique, ToIP et gestion de projet.</p>
+                            <div class="comp-card-footer">
+                                <span>Voir les AC &amp; preuves</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </a>
                     </div>
 
-                    <div class="col-lg-6 mb-4">
-                        <div class="card h-60 border-start border-3 border-info shadow-sm">
-                            <div class="card-body">
-
-
-                                <div class="d-grid gap-2">
-                                    <a href=programmer.html class="btn btn-sm btn-outline-info text-dark text-start">
-
-                                        <h4 class="card-title text-info">
-                                            <i class="fa-solid fa-code me-2"></i> PROGRAMMER
-                                        </h4>
-                                    </a>
-                                </div>
-
+                    <!-- Programmer -->
+                    <div class="col-md-6 col-xl-4">
+                        <a href="programmer.html" class="comp-card"
+                            style="--card-accent: #0891b2; --card-accent-bg: rgba(6, 182, 212, 0.12);">
+                            <div class="comp-card-top">
+                                <div class="comp-icon"><i class="fa-solid fa-code"></i></div>
+                                <span class="comp-meta-badge">S1 · S2 · S3 · 17 AC</span>
                             </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 mb-4">
-                        <div class="card h-60 border-start border-3 border-danger shadow-sm">
-                            <div class="card-body">
-
-                                <div class="alert alert-light text-center border mb-0 p-1">
-
-                                    <h4 class="card-title text-danger"><small><i class="fa-regular fa-clock"></i>
-                                            <i class="fa-solid fa-shield-halved me-2"></i> SÉCURISER
-                                    </h4>
-                                </div>
+                            <h3>PROGRAMMER</h3>
+                            <div class="comp-card-subtitle">Créer des outils informatiques pour les R&amp;T</div>
+                            <p>Scripts Python réseau &amp; sécurité (Scapy, MQTT, API), applications Web (HTML/CSS, Flask),
+                                bases de données SQL (PostgreSQL, MySQL) et collaboration Git.</p>
+                            <div class="comp-card-footer">
+                                <span>Voir les AC &amp; preuves</span>
+                                <i class="fa-solid fa-arrow-right"></i>
                             </div>
-                        </div>
+                        </a>
                     </div>
 
-                    <div class="col-lg-6 mb-4">
-                        <div class="card h-60 border-start border-3 border-secondary shadow-sm">
-                            <div class="card-body">
-
-                                <div class="alert alert-light text-center border mb-0 p-1">
-
-                                    <h4 class="card-title text-secondary"><small><i class="fa-regular fa-clock"></i>
-                                            <i class="fa-solid fa-chart-line me-2"></i> SURVEILLER
-                                    </h4>
-                                </div>
+                    <!-- Rapprocher -->
+                    <div class="col-md-6">
+                        <a href="rapprocher.html" class="comp-card"
+                            style="--card-accent: #65a30d; --card-accent-bg: rgba(101, 163, 13, 0.12);">
+                            <div class="comp-card-top">
+                                <div class="comp-icon"><i class="fa-solid fa-tower-broadcast"></i></div>
+                                <span class="comp-meta-badge">Parcours ROM · S3 · 7 AC</span>
                             </div>
-                        </div>
+                            <h3>RAPPROCHER</h3>
+                            <div class="comp-card-subtitle">Gérer les infrastructures et les services des réseaux opérateurs</div>
+                            <p>Réseaux d'accès fixes et mobiles, virtualisation de services réseaux, architectures et offres
+                                opérateurs, interconnexions WAN et automatisation d'équipements.</p>
+                            <div class="comp-card-footer">
+                                <span>Voir les AC &amp; preuves</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </a>
                     </div>
 
+                    <!-- Unifier -->
+                    <div class="col-md-6">
+                        <a href="unifier.html" class="comp-card"
+                            style="--card-accent: #1e3a8a; --card-accent-bg: rgba(30, 58, 138, 0.11);">
+                            <div class="comp-card-top">
+                                <div class="comp-icon"><i class="fa-solid fa-comments"></i></div>
+                                <span class="comp-meta-badge">Parcours ROM · S3 · 4 AC</span>
+                            </div>
+                            <h3>UNIFIER</h3>
+                            <div class="comp-card-subtitle">Gérer les communications unifiées et la vidéo sur Internet</div>
+                            <p>Architectures ToIP (serveur Asterisk, postes Cisco &amp; Fanvil, trunks SIP), politiques de
+                                Qualité de Service (QoS) et administration des services multimédias.</p>
+                            <div class="comp-card-footer">
+                                <span>Voir les AC &amp; preuves</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Portfolio Banner -->
+                <div class="portfolio-banner">
+                    <div>
+                        <h4><i class="fa-solid fa-layer-group text-info me-2"></i>Envie d'une vue globale de mes réalisations ?</h4>
+                        <p>Retrouvez l'ensemble de mes projets techniques — dont le rapport complet du Projet Pépinière, la
+                            SAÉ 1.3 sur les transmissions et mes développements Python/Web.</p>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="projets.html" class="btn btn-light fw-bold px-4 py-2 rounded-3">
+                            <i class="fa-solid fa-layer-group me-1"></i> Accéder au Portfolio Complet
+                        </a>
+                        <a href="CR/P%C3%A9pini%C3%A8re.pdf" target="_blank"
+                            class="btn btn-outline-light fw-semibold px-3 py-2 rounded-3">
+                            <i class="fa-solid fa-file-pdf text-danger me-1"></i> Rapport Pépinière
+                        </a>
+                    </div>
                 </div>
             </div>
-            <hr class="mb-4">
-            <div class="text-center">
-                <a href="projets.html" class="btn btn-dark btn-lg shadow">
-                    <i class="fa-solid fa-layer-group me-2"></i> Accéder au Portfolio Complet
-                </a>
-                <p class="text-muted mt-2 small">Vue d'ensemble de tous mes projets techniques.</p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer text-center">
+            <div class="container">
+                <div class="mb-2 fw-semibold" style="color: var(--ink-700);">
+                    Regis Japhet Diazenza Mouanda — Portfolio BUT Réseaux &amp; Télécommunications
+                </div>
+                <div>
+                    Dernière mise à jour : Décembre 2026 ·
+                    Inspiré du template <a href="https://startbootstrap.com/theme/resume" target="_blank">Start Bootstrap</a> ·
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#mentionsLegalesModal">Mentions Légales &amp; Crédits</a>
+                </div>
             </div>
-
+        </footer>
     </div>
-    </section>
 
+    <!-- Modal Mentions Légales -->
     <div class="modal fade" id="mentionsLegalesModal" tabindex="-1" aria-labelledby="mentionsLegalesLabel"
         aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="mentionsLegalesLabel">Mentions Légales & Crédits</h5>
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4">
+                <div class="modal-header border-bottom">
+                    <h5 class="modal-title fw-bold" id="mentionsLegalesLabel">Mentions Légales &amp; Crédits</h5>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
                 </div>
                 <div class="modal-body">
                     <h6 class="fw-bold">Éditeur du site</h6>
                     <p>
-                        <strong>Directeur de la publication : Regis Japhet Diazenza Mouanda</strong>.<br>
-                        Contact : <a href="mailto:regisdiazenza@gmail.com">regisdiazenza@gmail.com</a><br>
-                        <strong>Raison de ce site:</strong> Ce site a été réalisé dans le cadre de la SAE 1.4 "Se
-                        présenter sur Internet" du BUT Réseaux & Télécommunications.
+                        <strong>Directeur de la publication :</strong> Regis Japhet Diazenza Mouanda.<br />
+                        <strong>Contact :</strong> <a href="mailto:regisdiazenza@gmail.com">regisdiazenza@gmail.com</a><br />
+                        <strong>Objet :</strong> Portfolio universitaire et professionnel initié dans le cadre de la SAÉ 1.4
+                        « Se présenter sur Internet » du BUT Réseaux &amp; Télécommunications (IUT de Béthune).
                     </p>
-                    <hr>
-
+                    <hr />
                     <h6 class="fw-bold">Hébergement</h6>
                     <p>
-                        Ce site est hébergé par <strong>GitHub, Inc.</strong><br>
-                        Adresse : 88 Colin P Kelly Jr St, San Francisco, CA 94107, United States.<br>
-                        Téléphone : +1 877-448-4820
+                        Ce site est hébergé via GitHub Pages par <strong>GitHub, Inc.</strong><br />
+                        88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis.
                     </p>
-                    <hr>
-
+                    <hr />
                     <h6 class="fw-bold">Crédits</h6>
                     <p>
-                        <strong>Template :</strong> Ce site utilise le thème "Resume" créé par <a
-                            href="https://startbootstrap.com" target="_blank">Start Bootstrap</a> (Licence MIT).<br>
-                        <strong>Images & Contenu :</strong> Tous droits réservés à Regis Japhet Diazenza Mouanda, sauf
+                        <strong>Base technique :</strong> Bootstrap 5 et base du thème « Resume » par
+                        <a href="https://startbootstrap.com" target="_blank">Start Bootstrap</a> (Licence MIT).<br />
+                        <strong>Contenu &amp; travaux :</strong> Tous droits réservés à Regis Japhet Diazenza Mouanda, sauf
                         mention contraire.
                     </p>
-                    <hr>
-
+                    <hr />
                     <h6 class="fw-bold">Données personnelles</h6>
                     <p class="small text-muted mb-0">
-                        Ce site vitrine n'utilise pas de cookies publicitaires et ne collecte aucune donnée personnelle
-                        à votre insu.
+                        Ce site vitrine n'utilise aucun cookie publicitaire et ne collecte aucune donnée personnelle à votre insu.
                     </p>
                 </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                <div class="modal-footer border-top-0">
+                    <button type="button" class="btn btn-secondary btn-sm px-3" data-bs-dismiss="modal">Fermer</button>
                 </div>
             </div>
         </div>
     </div>
+
+    <!-- Modal En savoir plus -->
     <div class="modal fade" id="enSavoirPlusModal" tabindex="-1" aria-labelledby="enSavoirPlusLabel" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered modal-lg">
-            <div class="modal-content shadow">
-                <div class="modal-header bg-primary text-white">
-                    <h5 class="modal-title fw-bold" id="enSavoirPlusLabel">Mon Parcours & Mes Ambitions</h5>
+            <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+                <div class="modal-header text-white"
+                    style="background: linear-gradient(135deg, #0f172a 0%, #2563eb 100%);">
+                    <h5 class="modal-title fw-bold" id="enSavoirPlusLabel">
+                        <i class="fa-solid fa-user-graduate me-2"></i>Mon Parcours &amp; Mes Ambitions
+                    </h5>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
-                        aria-label="Close"></button>
+                        aria-label="Fermer"></button>
                 </div>
 
                 <div class="modal-body p-4">
-                    <p class="fs-5">
-                        Je suis un étudiant en <strong>BUT Réseaux et Télécommunications parcours Cybersécurité</strong>
-                        en première année à l’IUT de Béthune.
+                    <p class="fs-5 fw-semibold" style="color: var(--ink-900);">
+                        Étudiant en <strong>BUT Réseaux et Télécommunications — parcours ROM</strong> (Réseaux Opérateurs et
+                        Multimédia) à l'IUT de Béthune.
                     </p>
 
-                    <p>
-                        Titulaire d’un <strong>Baccalauréat en série C (Mathématiques et Physique-Chimie)</strong>
-                        obtenu en 2024 en République du Congo, je me suis orienté vers la Cybersécurité pour pouvoir
-                        empêcher les cyberattaques, assurer la protection des systèmes et des réseaux des
-                        infrastructures.
+                    <p style="line-height: 1.7;">
+                        Titulaire d'un <strong>Baccalauréat Scientifique série C</strong> (Mathématiques et Physique-Chimie,
+                        mention Assez Bien) obtenu en 2024 en République du Congo, je me passionne pour les architectures
+                        réseau, les télécommunications, la sécurité des infrastructures et l'automatisation des systèmes.
                     </p>
 
-                    <p class="text-muted fst-italic border-start border-3 ps-3">
-                        En début de formation à l’IUT, j’ai rencontré des difficultés notamment pour m’adapter avec le
-                        rythme de travail. Ayant des ressources complètement inconnues (programmation en Python,
-                        développement Web), j’ai dû redoubler d’efforts pour pouvoir m’accrocher.
-                    </p>
+                    <blockquote class="text-muted fst-italic border-start border-3 border-primary ps-3 my-3">
+                        À mon arrivée à l'IUT, j'ai dû m'adapter à un rythme soutenu et découvrir de nouvelles disciplines
+                        techniques comme la programmation en Python et le développement Web. Grâce à un travail régulier et
+                        aux projets concrets en équipe — notamment le projet Pépinière — j'ai transformé ce défi en véritable
+                        moteur de progression.
+                    </blockquote>
 
-                    <div class="alert alert-info border-0 mt-4">
-                        <h6 class="fw-bold"><i class="fa-solid fa-search me-2"></i>Recherche d'alternance</h6>
-                        <p class="mb-0">
-                            Je suis à la recherche d’une <strong>alternance pour une durée de deux ans</strong> afin de
-                            renforcer mes compétences et de mettre en pratique toutes les notions étudiées à l’IUT en
-                            matière du réseau et de la télécommunication.
+                    <div class="alert alert-primary border-0 rounded-3 mt-4">
+                        <h6 class="fw-bold mb-1"><i class="fa-solid fa-briefcase me-2"></i>Objectif professionnel &amp; Alternance</h6>
+                        <p class="mb-0 small" style="line-height: 1.6;">
+                            Motivé par la mise en pratique sur le terrain, je souhaite renforcer mes compétences en
+                            administration réseau, infrastructures opérateurs, communications unifiées et sécurité au sein
+                            d'une entreprise accueillant un alternant en Réseaux &amp; Télécommunications.
                         </p>
                     </div>
 
-                    <p class="mb-0 mt-3">
-                        Plus tard, je deviendrai expert en cybersécurité et je développerai des compétences dans l’IT,
-                        ce qui complétera un peu plus mon profil de passionné des technologies.
+                    <p class="mb-0 mt-3" style="line-height: 1.7;">
+                        À terme, mon ambition est d'évoluer vers un poste d'ingénieur ou d'expert en infrastructures réseaux,
+                        télécoms et cybersécurité, en combinant rigueur technique, curiosité technologique et travail d'équipe.
                     </p>
                 </div>
 
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Fermer</button>
-
+                <div class="modal-footer bg-light border-top-0">
+                    <a href="assets/CV_DIAZENZA%20MOUANDA%20Regis%20Japhet_res.pdf" class="btn btn-primary btn-sm px-3"
+                        target="_blank">
+                        <i class="fa-solid fa-file-pdf me-1"></i> Voir mon CV
+                    </a>
+                    <button type="button" class="btn btn-secondary btn-sm px-3" data-bs-dismiss="modal">Fermer</button>
                 </div>
             </div>
         </div>
     </div>
-    <!-- Bootstrap core JS-->
+
+    <!-- Bootstrap core JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Core theme JS-->
+    <!-- Core theme JS -->
     <script src="js/scripts.js"></script>
 </body>
-<footer class="bg-white py-5 text-center text-black-50">
-
-    <div class="conteainer px-5">
-        <div class="small text-center text-muted">
-            Dernière mise à jour en Janvier 2026 |
-            Ce <a href="https://startbootstrap.com/theme/resume" target="_blank">template</a> a été fait avec
-            <a href="https://startbootstrap.com" target="_blank">Start Bootstrap</a>
-
-            | <a href="#" data-bs-toggle="modal" data-bs-target="#mentionsLegalesModal">Mentions Légales & Crédits</a>
-
-        </div>
-    </div>
-</footer>
 
 </html>

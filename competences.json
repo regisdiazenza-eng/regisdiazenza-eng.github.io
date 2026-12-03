@@ -26,8 +26,8 @@
     "AC1103": {
         "titre": "Configurer les fonctions de base du réseau local",
         "theme": "bg-warning",
-        "contexte": "Déploiement de topologies réseaux simples en travaux pratiques.",
-        "action": "Configuration des interfaces (adressage IP), mise en place du routage de base et validation de la connectivité via des tests (ping, traceroute).",
+        "contexte": "Déploiement de topologies réseaux en travaux pratiques et dans le cadre du projet Pépinière.",
+        "action": "Configuration des interfaces (adressage IP), routage inter-VLAN (6 VLANs, EtherChannel LACP, NAT Overload, SSH, ACL étendues) et validation de la connectivité.",
         "outils": [
             "Cisco IOS",
             "Packet Tracer",
@@ -38,8 +38,8 @@
     "AC1104": {
         "titre": "Maîtriser les rôles et les principes fondamentaux des systèmes d'exploitation afin d'interagir avec ceux-ci pour la configuration et l'administration des réseaux et services fournis",
         "theme": "bg-warning",
-        "contexte": "Administration de systèmes d'exploitation serveurs et clients.",
-        "action": "Utilisation avancée de l'interface en ligne de commande (CLI) sous Linux et Windows pour gérer les processus, les droits et les services.",
+        "contexte": "Administration de systèmes d'exploitation serveurs et clients (TP et projet Pépinière).",
+        "action": "Déploiement sous VirtualBox de Windows Server 2016 (AD DS, DNS, DHCP, GPO) et Linux, utilisation avancée de la CLI et hébergement de services conteneurisés Docker (Flask, MySQL, TFTP, MQTT).",
         "outils": [
             "Linux",
             "Windows Server",
@@ -50,8 +50,8 @@
     "AC1105": {
         "titre": "Identifier les dysfonctionnements du réseau local et savoir les signaler",
         "theme": "bg-warning",
-        "contexte": "Interventions lors de TP d'infrastructures physiques et virtuelles.",
-        "action": "Diagnostic méthodique (couche par couche) pour résoudre des problèmes de câblage, corriger des erreurs d'adressage IP et reconfigurer des équipements.",
+        "contexte": "Interventions lors de TP d'infrastructures physiques et virtuelles et audit de sécurité du projet Pépinière.",
+        "action": "Diagnostic méthodique (résolution d'incidents SSH, captures Wireshark), tests de vulnérabilité VLAN Hopping / RTP (Scapy) et sécurisation par ACL étendues, isolation des ports inutilisés et supervision centralisée.",
         "outils": [
             "Ping/Traceroute",
             "Câbleur",
@@ -109,8 +109,8 @@
     "AC1204": {
         "titre": "Connecter les systèmes de ToIP",
         "theme": "bg-primary",
-        "contexte": "Déploiement de services de téléphonie sur un réseau de données.",
-        "action": "Installation et configuration de postes téléphoniques IP, attribution de VLANs dédiés à la voix et analyse des flux avec Wireshark.",
+        "contexte": "Déploiement de services de téléphonie sur un réseau de données (TP et projet Pépinière).",
+        "action": "Installation d'un serveur Asterisk et de téléphones IP Cisco/Fanvil sur un VLAN Voix dédié (VLAN 54) avec réservations DHCP/TFTP, QoS, plan de numérotation et trunks SIP vers la pépinière.",
         "outils": [
             "Téléphones IP",
             "VLANs Voix",
@@ -203,5 +203,357 @@
             "GitLab"
         ],
         "resultat": "Code sécurisé, historique de modifications clair et déploiement continu du portfolio."
+    },
+    "AC2101": {
+        "titre": "Configurer et dépanner le routage dynamique dans un réseau",
+        "theme": "bg-warning",
+        "contexte": "BUT 1 (S2) — Niveau 2 Administrer un réseau.",
+        "action": "Mise en place et dépannage de protocoles de routage dynamique (OSPF, RIP, BGP).",
+        "outils": ["OSPF", "BGP", "Cisco IOS"],
+        "resultat": "BUT 1 (S2)."
+    },
+    "AC2102": {
+        "titre": "Configurer et expliquer une politique simple de QoS et les fonctions de base de la sécurité d'un réseau",
+        "theme": "bg-warning",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Priorisation QoS voix sur VLAN 54, SSH/RSA, ACL étendues et isolation contre le VLAN Hopping.",
+        "outils": ["QoS", "ACL Cisco", "SSH/RSA", "VLAN_INUTILE"],
+        "resultat": "Infrastructure réseau segmentée, priorisée et sécurisée."
+    },
+    "AC2103": {
+        "titre": "Déployer des postes clients et des solutions virtualisées adaptées à une situation donnée",
+        "theme": "bg-warning",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Déploiement de 6 VMs sous VirtualBox, postes clients Windows/Linux/macOS joints au domaine AD et conteneurs Docker.",
+        "outils": ["VirtualBox", "Docker", "Active Directory"],
+        "resultat": "Architecture virtualisée et postes clients multi-OS opérationnels."
+    },
+    "AC2104": {
+        "titre": "Déployer des services réseaux avancés",
+        "theme": "bg-warning",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Déploiement de services AD DS, DNS, DHCP multi-VLAN, GPO, TFTP, Asterisk, ChirpStack et MQTT.",
+        "outils": ["Windows Server", "DNS/DHCP", "TFTP", "MQTT"],
+        "resultat": "Services d'entreprise interconnectés et administrés."
+    },
+    "AC2105": {
+        "titre": "Identifier les réseaux opérateurs et l'architecture d'Internet",
+        "theme": "bg-warning",
+        "contexte": "BUT 1 (S2) — Niveau 2 Administrer un réseau.",
+        "action": "Étude des systèmes autonomes (AS), du routage inter-domaine et des réseaux d'opérateurs.",
+        "outils": ["Architecture Internet", "AS / BGP", "Réseaux opérateurs"],
+        "resultat": "BUT 1 (S2)."
+    },
+    "AC2106": {
+        "titre": "Travailler en équipe pour développer ses compétences professionnelles",
+        "theme": "bg-warning",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Coordination en équipe de 5 étudiants via matrice RACI, diagramme de Gantt et journal de bord.",
+        "outils": ["Matrice RACI", "Gantt", "Travail collaboratif"],
+        "resultat": "Livraison coordonnée d'une infrastructure complète."
+    },
+    "AC3101": {
+        "titre": "Concevoir un projet de réseau informatique d'une entreprise en intégrant les problématiques de haute disponibilité, de QoS, de sécurité et de supervision",
+        "theme": "bg-warning",
+        "contexte": "BUT 2 (S3) — Niveau 3 Concevoir un réseau.",
+        "action": "Conception complète d'un réseau d'entreprise résilient et sécurisé.",
+        "outils": ["Haute disponibilité", "QoS", "Sécurité", "Supervision"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3102": {
+        "titre": "Réaliser la documentation technique de ce projet",
+        "theme": "bg-warning",
+        "contexte": "BUT 2 (S3) — Niveau 3 Concevoir un réseau.",
+        "action": "Rédaction de la documentation d'architecture et d'exploitation.",
+        "outils": ["Documentation technique", "Draw.io"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3103": {
+        "titre": "Réaliser une maquette de démonstration du projet",
+        "theme": "bg-warning",
+        "contexte": "BUT 2 (S3) — Niveau 3 Concevoir un réseau.",
+        "action": "Construction et validation d'une maquette de démonstration complète.",
+        "outils": ["Maquettage réseau", "Virtualisation"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3104": {
+        "titre": "Défendre/argumenter un projet",
+        "theme": "bg-warning",
+        "contexte": "BUT 2 (S3) — Niveau 3 Concevoir un réseau.",
+        "action": "Soutenance et argumentation technique des choix d'architecture.",
+        "outils": ["Soutenance orale", "Argumentation technique"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3105": {
+        "titre": "Communiquer avec les acteurs du projet",
+        "theme": "bg-warning",
+        "contexte": "BUT 2 (S3) — Niveau 3 Concevoir un réseau.",
+        "action": "Échanges réguliers avec les clients, commanditaires et équipes techniques.",
+        "outils": ["Communication projet"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3106": {
+        "titre": "Gérer le projet et les différentes étapes de sa mise en œuvre en respectant les délais",
+        "theme": "bg-warning",
+        "contexte": "BUT 2 (S3) — Niveau 3 Concevoir un réseau.",
+        "action": "Planification, pilotage des jalons et respect du calendrier.",
+        "outils": ["Gestion de projet", "Gantt", "RACI"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC2201": {
+        "titre": "Déployer et caractériser des systèmes de transmissions complexes",
+        "theme": "bg-primary",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Déploiement IoT LoRa/LoRaWAN, analyse spectrale SDRSharp/GSP-730 et étude de portée (0,5 à 2,5 km).",
+        "outils": ["LoRaWAN", "SDRSharp", "GSP-730", "ChirpStack"],
+        "resultat": "Liaison sans fil IoT caractérisée et opérationnelle."
+    },
+    "AC2202": {
+        "titre": "Mettre en place un accès distant sécurisé",
+        "theme": "bg-primary",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Administration distante sécurisée SSH/RSA sur équipements Cisco.",
+        "outils": ["SSH / RSA", "VPN"],
+        "resultat": "Accès d'administration distant chiffré et maîtrisé."
+    },
+    "AC2203": {
+        "titre": "Mettre en place une connexion multi-site via un réseau opérateur",
+        "theme": "bg-primary",
+        "contexte": "BUT 1 (S2) — Niveau 2 Connecter.",
+        "action": "Interconnexion de sites distants à travers un réseau opérateur.",
+        "outils": ["WAN", "MPLS", "VPN site-à-site"],
+        "resultat": "BUT 1 (S2)."
+    },
+    "AC2204": {
+        "titre": "Déployer des réseaux d'accès des opérateurs",
+        "theme": "bg-primary",
+        "contexte": "BUT 1 (S2) — Niveau 2 Connecter.",
+        "action": "Déploiement d'équipements de réseaux d'accès fixes et mobiles opérateurs.",
+        "outils": ["FTTH / GPON", "Accès mobile"],
+        "resultat": "BUT 1 (S2)."
+    },
+    "AC2205": {
+        "titre": "Capacité à questionner un cahier des charges RT",
+        "theme": "bg-primary",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Analyse des besoins d'entreprise en pépinière, validation des contraintes et schématisation Draw.io.",
+        "outils": ["Cahier des charges", "Draw.io"],
+        "resultat": "Architecture conforme aux exigences métier."
+    },
+    "AC3201": {
+        "titre": "Déployer un système de communication pour l'entreprise",
+        "theme": "bg-primary",
+        "contexte": "BUT 2 (S3) — Niveau 3 Connecter.",
+        "action": "Déploiement d'une solution de communication complète sur IP.",
+        "outils": ["Communications sur IP"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3202": {
+        "titre": "Déployer un réseau d'accès sans fil pour le réseau d'entreprise en intégrant les enjeux de la sécurité",
+        "theme": "bg-primary",
+        "contexte": "BUT 2 (S3) — Niveau 3 Connecter.",
+        "action": "Déploiement Wi-Fi d'entreprise sécurisé.",
+        "outils": ["Wi-Fi entreprise", "Sécurité sans fil"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3203": {
+        "titre": "Déployer un réseau d'accès fixe ou mobile pour un opérateur de télécommunications en intégrant la sécurité",
+        "theme": "bg-primary",
+        "contexte": "BUT 2 (S3) — Niveau 3 Connecter.",
+        "action": "Déploiement sécurisé d'un réseau d'accès opérateur.",
+        "outils": ["Accès fixe / mobile", "Sécurité opérateur"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3204": {
+        "titre": "Permettre aux collaborateurs de se connecter de manière sécurisée au système d'information de l'entreprise",
+        "theme": "bg-primary",
+        "contexte": "BUT 2 (S3) — Niveau 3 Connecter.",
+        "action": "Mise en œuvre d'accès distants sécurisés pour les collaborateurs.",
+        "outils": ["VPN", "Authentification forte"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3205": {
+        "titre": "Collaborer en mode projet en français et en anglais",
+        "theme": "bg-primary",
+        "contexte": "BUT 2 (S3) — Niveau 3 Connecter.",
+        "action": "Collaboration bilingue français/anglais en contexte projet.",
+        "outils": ["Gestion de projet", "Anglais technique"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC2301": {
+        "titre": "Automatiser l'administration système avec des scripts",
+        "theme": "bg-info",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Script d'administration Docker, scripts de montage réseau et scripts Bash d'administration Linux.",
+        "outils": ["Bash", "Python", "Docker"],
+        "resultat": "Déploiement et gestion de services automatisés."
+    },
+    "AC2302": {
+        "titre": "Développer une application à partir d'un cahier des charges donné, pour le Web ou les périphériques mobiles",
+        "theme": "bg-info",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Développement de l'application web intranet Flask avec tableau de bord IoT et caméras IP.",
+        "outils": ["Flask", "HTML/CSS", "Docker"],
+        "resultat": "Application web de supervision déployée."
+    },
+    "AC2303": {
+        "titre": "Utiliser un protocole réseau pour programmer une application client/serveur",
+        "theme": "bg-info",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Collecte IoT MQTT/ChirpStack en Python, scripts Scapy et extraction de flux RTP.",
+        "outils": ["Python", "MQTT", "Scapy", "RTP"],
+        "resultat": "Scripts réseau fonctionnels sur protocoles réels."
+    },
+    "AC2304": {
+        "titre": "Installer, administrer un système de gestion de données",
+        "theme": "bg-info",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Déploiement et administration d'une base de données MySQL dans un conteneur Docker.",
+        "outils": ["MySQL", "PostgreSQL", "Docker"],
+        "resultat": "SGBD relationnel opérationnel et conteneurisé."
+    },
+    "AC2305": {
+        "titre": "Accéder à un ensemble de données depuis une application et/ou un site web",
+        "theme": "bg-info",
+        "contexte": "BUT 1 (S2) & Projet Pépinière.",
+        "action": "Interfaçage Flask + SQLAlchemy avec MySQL pour restituer les relevés des capteurs LoRaWAN.",
+        "outils": ["Flask", "SQLAlchemy", "MySQL"],
+        "resultat": "Visualisation dynamique des données sur l'intranet."
+    },
+    "AC3301": {
+        "titre": "Élaborer les spécifications techniques et le cahier des charges d'une application informatique",
+        "theme": "bg-info",
+        "contexte": "BUT 2 (S3) — Niveau 3 Programmer.",
+        "action": "Rédaction de spécifications techniques et fonctionnelles.",
+        "outils": ["Spécifications", "Cahier des charges"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3302": {
+        "titre": "Mettre en place un environnement de travail collaboratif",
+        "theme": "bg-info",
+        "contexte": "BUT 2 (S3) — Niveau 3 Programmer.",
+        "action": "Configuration d'outils collaboratifs de développement et CI/CD.",
+        "outils": ["Git", "GitLab / GitHub"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3303": {
+        "titre": "Participer à la formation des utilisateurs",
+        "theme": "bg-info",
+        "contexte": "BUT 2 (S3) — Niveau 3 Programmer.",
+        "action": "Accompagnement et création de supports de prise en main utilisateurs.",
+        "outils": ["Documentation utilisateur", "Formation"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3304": {
+        "titre": "Déployer et maintenir une solution informatique",
+        "theme": "bg-info",
+        "contexte": "BUT 2 (S3) — Niveau 3 Programmer.",
+        "action": "Mise en production et maintenance évolutive d'une application R&T.",
+        "outils": ["Docker", "Déploiement"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3305": {
+        "titre": "S'informer sur les évolutions et les nouveautés technologiques",
+        "theme": "bg-info",
+        "contexte": "BUT 2 (S3) — Niveau 3 Programmer.",
+        "action": "Veille technologique continue sur les outils et frameworks R&T.",
+        "outils": ["Veille technologique"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3306": {
+        "titre": "Sécuriser l'environnement numérique d'une application",
+        "theme": "bg-info",
+        "contexte": "BUT 2 (S3) — Niveau 3 Programmer.",
+        "action": "Durcissement et sécurisation de la chaîne applicative.",
+        "outils": ["Sécurité applicative"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC2401ROM": {
+        "titre": "Administrer les réseaux d'accès fixes et mobiles",
+        "theme": "bg-success",
+        "contexte": "BUT 2 (S3) Parcours ROM — Rapprocher (Niveau 1).",
+        "action": "Administration des réseaux d'accès fixes (FTTH/GPON) et mobiles (4G/5G).",
+        "outils": ["FTTH / GPON", "4G / 5G"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC2402ROM": {
+        "titre": "Virtualiser des services réseaux",
+        "theme": "bg-success",
+        "contexte": "BUT 2 (S3) Parcours ROM — bases S2 (Projet Pépinière).",
+        "action": "Déploiement de 6 VMs VirtualBox et services conteneurisés Docker (TFTP, MQTT, Flask, MySQL, Asterisk, ChirpStack).",
+        "outils": ["VirtualBox", "Docker", "Services virtualisés"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC2403ROM": {
+        "titre": "Décrire/comprendre l'architecture et les offres des opérateurs",
+        "theme": "bg-success",
+        "contexte": "BUT 2 (S3) Parcours ROM — Rapprocher (Niveau 1).",
+        "action": "Analyse des couches accès/collecte/cœur et des offres opérateurs entreprises.",
+        "outils": ["Architectures opérateurs", "SLA", "MPLS"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC2404ROM": {
+        "titre": "Gérer le routage/commutation et les interconnexions",
+        "theme": "bg-success",
+        "contexte": "BUT 2 (S3) Parcours ROM — bases S2 (Projet Pépinière).",
+        "action": "Commutation 6 VLANs, Trunks, EtherChannel LACP, routage inter-VLAN, ACL et interconnexion WAN / NAT Overload.",
+        "outils": ["Cisco IOS", "EtherChannel LACP", "Routage & WAN"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC2405ROM": {
+        "titre": "Automatiser la gestion des équipements réseaux",
+        "theme": "bg-success",
+        "contexte": "BUT 2 (S3) Parcours ROM — bases S2 (Projet Pépinière).",
+        "action": "Serveur TFTP de sauvegarde/restauration Cisco et script d'administration des services Docker.",
+        "outils": ["TFTP", "Python / Bash", "SSH"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3401ROM": {
+        "titre": "Administrer/superviser les infrastructures et les services télécom",
+        "theme": "bg-success",
+        "contexte": "BUT 2 (S4) / BUT 3 Parcours ROM — Rapprocher (Niveau 2).",
+        "action": "Supervision et gestion d'incidents d'infrastructures télécom.",
+        "outils": ["Supervision télécom"],
+        "resultat": "À venir (S4 / BUT 3)."
+    },
+    "AC3402ROM": {
+        "titre": "Administrer et déployer des fonctions réseaux virtualisées et programmer le réseau",
+        "theme": "bg-success",
+        "contexte": "BUT 2 (S4) / BUT 3 Parcours ROM — Rapprocher (Niveau 2).",
+        "action": "Déploiement NFV et programmabilité réseau (SDN / API).",
+        "outils": ["NFV", "SDN", "Programmation réseau"],
+        "resultat": "À venir (S4 / BUT 3)."
+    },
+    "AC2501ROM": {
+        "titre": "Choisir une architecture et déployer des services de ToIP",
+        "theme": "bg-dark",
+        "contexte": "BUT 2 (S3) Parcours ROM — bases S2 (Projet Pépinière).",
+        "action": "Déploiement d'un serveur Asterisk et de postes IP Cisco et Fanvil sur VLAN Voix 54 avec DHCP/TFTP.",
+        "outils": ["Asterisk", "Cisco & Fanvil", "VLAN Voix 54", "TFTP"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC2502ROM": {
+        "titre": "Administrer un service de téléphonie pour l'entreprise",
+        "theme": "bg-dark",
+        "contexte": "BUT 2 (S3) Parcours ROM — bases S2 (Projet Pépinière).",
+        "action": "Comptes SIP, plan de numérotation, trunks SIP vers la pépinière, ACL_TELEPHONIE et audit RTP.",
+        "outils": ["SIP", "Trunks SIP", "ACL_TELEPHONIE", "RTP"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC2503ROM": {
+        "titre": "Mettre en place une politique de QoS pour les applications",
+        "theme": "bg-dark",
+        "contexte": "BUT 2 (S3) Parcours ROM — bases S2 (Projet Pépinière).",
+        "action": "Politique de Qualité de Service (QoS) priorisant les flux voix sur le VLAN dédié 54.",
+        "outils": ["QoS VoIP", "Priorisation trafic", "VLAN Voix / Vidéo"],
+        "resultat": "En cours (BUT 2 · S3)."
+    },
+    "AC3501ROM": {
+        "titre": "Administrer les services multimédias pour une entreprise",
+        "theme": "bg-dark",
+        "contexte": "BUT 2 (S4) / BUT 3 Parcours ROM — Unifier (Niveau 2).",
+        "action": "Administration des communications unifiées et services vidéo d'entreprise.",
+        "outils": ["Communications unifiées", "Vidéo sur IP"],
+        "resultat": "À venir (S4 / BUT 3)."
     }
 }

@@ -6,8 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
     <title>Détails Compétence Administrer - Regis Japhet</title>
     <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
     <link href="css/styles.css" rel="stylesheet" />
     
     <style>
@@ -24,8 +23,110 @@
 
         body {
             background: var(--bg-gradient);
-            font-family: 'Muli', sans-serif;
+            font-family: 'Inter', sans-serif;
             color: #1e293b;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            text-transform: none;
+            letter-spacing: -0.02em;
+        }
+
+        #sideNav {
+            background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 4px 0 24px rgba(15, 23, 42, 0.18);
+        }
+
+        .sidebar-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem 1rem;
+        }
+
+        .sidebar-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 0.7rem;
+        }
+
+        .sidebar-name {
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.94rem;
+            line-height: 1.25;
+        }
+
+        .sidebar-role {
+            color: #94a3b8;
+            font-size: 0.74rem;
+            margin-top: 0.2rem;
+        }
+
+        #sideNav .navbar-nav {
+            width: 100%;
+            padding: 0 0.8rem;
+        }
+
+        #sideNav .nav-section-label {
+            color: #64748b;
+            font-size: 0.66rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 0.7rem 0.75rem 0.25rem;
+            text-align: left;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link {
+            color: #cbd5e1;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: none;
+            letter-spacing: 0;
+            padding: 0.48rem 0.8rem;
+            border-radius: 9px;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: var(--transition);
+            text-align: left;
+            margin-bottom: 0.14rem;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            color: #ffffff;
+            background: var(--primary-color);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+        }
+
+        .sidebar-comp-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            flex-shrink: 0;
         }
 
         .resume-section-content {
@@ -392,19 +493,164 @@
         .evidence-img-container:hover .evidence-overlay {
             opacity: 1;
         }
+
+        .ce-meta-box {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin-top: 1.75rem;
+        }
+
+        .ce-meta-box h6 {
+            color: #fcd34d;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.78rem;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.65rem;
+        }
+
+        .ce-meta-box ul {
+            margin-bottom: 0;
+            padding-left: 1.2rem;
+            font-size: 0.92rem;
+            opacity: 0.92;
+        }
+
+        .level-nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .level-pill {
+            background: #ffffff;
+            color: #1e293b;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 999px;
+            padding: 0.55rem 1.25rem;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .level-pill:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-hover);
+            background: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .level-heading {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .level-heading h4 {
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0;
+            font-size: 1.3rem;
+        }
+
+        .level-tag {
+            background: var(--primary-color);
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.78rem;
+            padding: 0.3rem 0.85rem;
+            border-radius: 30px;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .level-tag-n2 {
+            background: #d97706;
+        }
+
+        .level-tag-n3 {
+            background: #92400e;
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            margin-left: 0.65rem;
+            vertical-align: middle;
+        }
+
+        .status-pill-progress {
+            background: #fef3c7;
+            color: #92400e;
+            border: 1px solid #fcd34d;
+        }
+
+        .status-pill-upcoming {
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+        }
+
+        .pending-proof-box {
+            background: #f8fafc;
+            border: 1.5px dashed #cbd5e1;
+            border-radius: 12px;
+            padding: 1.15rem 1.35rem;
+            color: #475569;
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
     </style>
 </head>
 
 <body id="page-top">
     <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-warning fixed-top" id="sideNav">
-        <a class="navbar-brand js-scroll-trigger" href="index.html">
-            <span class="d-block d-lg-none">Regis Japhet</span>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+        <a class="navbar-brand" href="index.html">
+            <span class="d-block d-lg-none fw-bold">Regis Japhet</span>
+            <div class="d-none d-lg-flex sidebar-profile">
+                <div class="sidebar-avatar">RJ</div>
+                <div class="sidebar-name">Regis Japhet</div>
+                <div class="sidebar-role">Compétence · Administrer</div>
+            </div>
         </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link" href="index.html">Retour Accueil</a></li>
-                <li class="nav-item"><a class="nav-link" href="index.html#compétences">Mes Compétences</a></li>
+                <li class="nav-section-label">Site</li>
+                <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="projets.html"><i class="fa-solid fa-layer-group"></i> Projets</a></li>
+
+                <li class="nav-section-label">Cette page</li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-1"><i class="fa-solid fa-1"></i> Niveau 1 (BUT 1 - S1)</a></li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-2"><i class="fa-solid fa-2"></i> Niveau 2 (BUT 1 - S2)</a></li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-3"><i class="fa-solid fa-3"></i> Niveau 3 (BUT 2 - S3)</a></li>
+
+                <li class="nav-section-label">Compétences BUT</li>
+                <li class="nav-item"><a class="nav-link active" href="administrer.html"><span class="sidebar-comp-dot" style="background: #ffffff;"></span> Administrer</a></li>
+                <li class="nav-item"><a class="nav-link" href="connecter.html"><span class="sidebar-comp-dot" style="background: #2563eb;"></span> Connecter</a></li>
+                <li class="nav-item"><a class="nav-link" href="programmer.html"><span class="sidebar-comp-dot" style="background: #06b6d4;"></span> Programmer</a></li>
+                <li class="nav-item"><a class="nav-link" href="rapprocher.html"><span class="sidebar-comp-dot" style="background: #65a30d;"></span> Rapprocher</a></li>
+                <li class="nav-item"><a class="nav-link" href="unifier.html"><span class="sidebar-comp-dot" style="background: #60a5fa;"></span> Unifier</a></li>
             </ul>
         </div>
     </nav>
@@ -418,15 +664,51 @@
                 <div class="competence-header">
                     <h1>Administrer</h1>
                     <p>
-                        Gérer, superviser et configurer l'ensemble des infrastructures systèmes et des réseaux locaux d'entreprise. 
-                        Ce pôle certifie une solide expertise pratique dans l'administration d'équipements actifs (VLANs, trunks Cisco, routage statique, STP, EtherChannel) et le déploiement de serveurs virtualisés (Active Directory et conteneurs Docker).
+                        <strong>Administrer les réseaux et l'Internet.</strong> Gérer, superviser et configurer l'ensemble des infrastructures systèmes et des réseaux locaux d'entreprise.
+                        Ce pôle couvre l'administration d'équipements actifs (VLANs, trunks Cisco, routage, STP, EtherChannel, QoS, sécurité), le déploiement de services réseaux virtualisés et la conception d'architectures d'entreprise.
                     </p>
+                    <div class="row g-3 mt-1">
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-briefcase me-1"></i> Situations professionnelles</h6>
+                                <ul>
+                                    <li>Conception et administration de l'infrastructure du réseau informatique d'une entreprise</li>
+                                    <li>Installation et administration des services réseau informatique d'une entreprise</li>
+                                    <li>Déploiement et administration des solutions fixes pour les clients d'un opérateur de télécommunication</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-check-double me-1"></i> Composantes essentielles (CE)</h6>
+                                <ul>
+                                    <li><strong>CE1.01</strong> : en choisissant les solutions et technologies réseaux adaptées</li>
+                                    <li><strong>CE1.02</strong> : en respectant les principes fondamentaux de la sécurité informatique</li>
+                                    <li><strong>CE1.03</strong> : en utilisant une approche rigoureuse pour la résolution des dysfonctionnements</li>
+                                    <li><strong>CE1.04</strong> : en respectant les règles métiers</li>
+                                    <li><strong>CE1.05</strong> : en assurant une veille technologique</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Level Navigation -->
+                <div class="level-nav-pills">
+                    <a href="#niveau-1" class="level-pill"><i class="fa-solid fa-1 me-2"></i>Niveau 1 (BUT 1 · S1) : Assister l'administrateur du réseau</a>
+                    <a href="#niveau-2" class="level-pill"><i class="fa-solid fa-2 me-2"></i>Niveau 2 (BUT 1 · S2) : Administrer un réseau</a>
+                    <a href="#niveau-3" class="level-pill"><i class="fa-solid fa-3 me-2"></i>Niveau 3 (BUT 2 · S3) : Concevoir un réseau</a>
                 </div>
 
                 <!-- AC Grid Showcase -->
                 <div class="ac-grid-container">
                     <h3 class="mb-4 fw-bold" style="color: #0f172a;">Apprentissages Critiques (AC)</h3>
                     <p class="text-muted mb-4">Cliquez sur un apprentissage critique pour faire défiler la page et voir ses preuves réelles et détails techniques correspondants.</p>
+
+                    <div class="level-heading" id="niveau-1">
+                        <span class="level-tag">Niveau 1 · BUT 1 (S1)</span>
+                        <h4>Assister l'administrateur du réseau</h4>
+                    </div>
                     
                     <div class="row g-4">
                         <!-- AC 11.01 -->
@@ -495,11 +777,116 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- Niveau 2 Grid -->
+                    <div class="level-heading mt-5" id="niveau-2">
+                        <span class="level-tag level-tag-n2">Niveau 2 · BUT 1 (S2)</span>
+                        <h4>Administrer un réseau</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2101')">
+                                <span class="ac-badge">AC21.01</span>
+                                <h4>Configurer et dépanner le routage dynamique dans un réseau</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2102')">
+                                <span class="ac-badge">AC21.02</span>
+                                <h4>Configurer et expliquer une politique simple de QoS et les fonctions de base de la sécurité d'un réseau</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2103')">
+                                <span class="ac-badge">AC21.03</span>
+                                <h4>Déployer des postes clients et des solutions virtualisées adaptées à une situation donnée</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2104')">
+                                <span class="ac-badge">AC21.04</span>
+                                <h4>Déployer des services réseaux avancés</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2105')">
+                                <span class="ac-badge">AC21.05</span>
+                                <h4>Identifier les réseaux opérateurs et l'architecture d'Internet</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2106')">
+                                <span class="ac-badge">AC21.06</span>
+                                <h4>Travailler en équipe pour développer ses compétences professionnelles</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 3 Grid -->
+                    <div class="level-heading mt-5" id="niveau-3">
+                        <span class="level-tag level-tag-n3">Niveau 3 · BUT 2 (S3)</span>
+                        <h4>Concevoir un réseau</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3101')">
+                                <span class="ac-badge">AC31.01</span>
+                                <h4>Concevoir un projet de réseau informatique d'une entreprise en intégrant les problématiques de haute disponibilité, de QoS, de sécurité et de supervision</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3102')">
+                                <span class="ac-badge">AC31.02</span>
+                                <h4>Réaliser la documentation technique de ce projet</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3103')">
+                                <span class="ac-badge">AC31.03</span>
+                                <h4>Réaliser une maquette de démonstration du projet</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3104')">
+                                <span class="ac-badge">AC31.04</span>
+                                <h4>Défendre/argumenter un projet</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3105')">
+                                <span class="ac-badge">AC31.05</span>
+                                <h4>Communiquer avec les acteurs du projet</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3106')">
+                                <span class="ac-badge">AC31.06</span>
+                                <h4>Gérer le projet et les différentes étapes de sa mise en œuvre en respectant les délais</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Detailed sections -->
                 <h2 class="detail-section-title">Dossier de Preuves Détaillé</h2>
                 <div class="ac-details-list">
+
+                    <div class="level-heading">
+                        <span class="level-tag">Niveau 1 · BUT 1 (S1)</span>
+                        <h4>Assister l'administrateur du réseau</h4>
+                    </div>
                     
                     <!-- Detail AC11.01 -->
                     <div class="ac-detail-card" id="AC1101">
@@ -635,6 +1022,11 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Dans le cadre du projet intégrateur Pépinière (« Construire un réseau informatique pour une entreprise »), j'ai participé au déploiement complet du réseau LAN sur équipements Cisco réels : segmentation en 6 VLANs métiers (IT, Services Centraux, Production, Téléphonie, Caméras, Serveurs), routage inter-VLAN avec relais DHCP (<code>ip helper-address</code>), liaisons Trunk entre commutateurs, agrégation de liens <strong>EtherChannel (LACP)</strong> pour la redondance, <strong>NAT Overload</strong> vers Internet, sécurisation de l'accès distant par <strong>SSH/RSA</strong> et cloisonnement inter-VLAN par <strong>ACL étendues</strong>.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Cisco Catalyst Switchs</span>
@@ -643,6 +1035,7 @@
                                 <span class="tool-tag">Spanning Tree Protocol (STP)</span>
                                 <span class="tool-tag">EtherChannel (LACP)</span>
                                 <span class="tool-tag">SSH / RSA Cryptographie</span>
+                                <span class="tool-tag">NAT Overload & ACL étendues</span>
                             </div>
                         </div>
 
@@ -701,6 +1094,16 @@
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
                             </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Architecture 6 VLANs, routage inter-VLAN, EtherChannel LACP, NAT Overload, SSH et ACL Cisco</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
                         </div>
 
                         <div class="evidence-screenshots-header">
@@ -732,11 +1135,18 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Le projet Pépinière renforce directement cet apprentissage critique par le déploiement de 6 machines virtuelles sous <strong>VirtualBox</strong> (Windows Server 2016, Ubuntu Linux, Asterisk, Windows 10, macOS) : mise en place d'un contrôleur de domaine <strong>Active Directory (AD DS)</strong> (<code>dom-societe5.local</code>), des services <strong>DNS</strong> et <strong>DHCP</strong> multi-VLANs, d'Unités d'Organisation, de groupes de sécurité et de <strong>GPO</strong> (fond d'écran et lecteurs réseau partagés), ainsi que de services conteneurisés sous <strong>Docker</strong> (serveur <strong>TFTP</strong> de sauvegarde des configurations Cisco, application web Flask, base de données MySQL et broker <strong>MQTT</strong>).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Windows Server Active Directory</span>
+                                <span class="tool-tag">DNS / DHCP / GPO</span>
                                 <span class="tool-tag">Linux Server d'administration</span>
                                 <span class="tool-tag">Docker Containerisation</span>
+                                <span class="tool-tag">Serveur TFTP & MQTT</span>
                                 <span class="tool-tag">Docker Compose multi-réseaux</span>
                                 <span class="tool-tag">Bash / PowerShell scripts</span>
                             </div>
@@ -787,6 +1197,16 @@
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
                             </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | VirtualBox, Windows Server 2016 (AD DS, DNS, DHCP, GPO) et services Docker (TFTP, Flask, MySQL, MQTT)</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
                         </div>
 
                         <div class="evidence-screenshots-header">
@@ -824,11 +1244,17 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Le projet Pépinière illustre concrètement le diagnostic d'incidents et la sécurisation du réseau local : résolution d'erreurs de clés de chiffrement SSH sur les équipements Cisco, tests d'audit de sécurité et captures <strong>Wireshark</strong> sur des attaques <strong>VLAN Hopping</strong> (<em>Switch Spoofing</em> DTP et <em>Double Tagging</em> 802.1Q) et sur des flux <strong>RTP/VoIP</strong>, mise en œuvre de contre-mesures (isolation des ports orphelins dans un <code>VLAN_INUTILE</code> avec <code>shutdown</code>, filtrage strict par <strong>ACL étendues</strong>) et déploiement d'une interface centralisée de supervision (capteurs IoT et caméras IP).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
-                                <span class="tool-tag">Wireshark (DNS captures)</span>
+                                <span class="tool-tag">Wireshark (DNS, DTP, 802.1Q, RTP)</span>
                                 <span class="tool-tag">Python Scapy packet crafting</span>
                                 <span class="tool-tag">Linux iptables (Firewall CLI)</span>
+                                <span class="tool-tag">ACL Cisco & Isolation VLAN_INUTILE</span>
                                 <span class="tool-tag">Redirections ARP / IP forward</span>
                             </div>
                         </div>
@@ -878,6 +1304,16 @@
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
                             </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Diagnostic SSH, audit VLAN Hopping & VoIP (Wireshark/Scapy), contre-mesures ACL/ports inutilisés et supervision</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
                         </div>
                     </div>
 
@@ -897,12 +1333,18 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Lors du projet Pépinière, nous avons installé et configuré des postes clients hétérogènes (<strong>Windows 10, macOS et Linux</strong>) sous VirtualBox, configuré l'attribution automatique de leurs paramètres IP via les étendues <strong>DHCP</strong> (passerelle et DNS) et réalisé leur <strong>intégration au domaine Active Directory</strong> (<code>dom-societe5.local</code>) avec montage automatique des lecteurs réseau partagés à l'ouverture de session.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Interface réseau client (ip a, ip link)</span>
                                 <span class="tool-tag">Configuration de routes (ip route)</span>
                                 <span class="tool-tag">Cache ARP client (ip neighbor)</span>
                                 <span class="tool-tag">Vérifications d'adresses CIDR / loopback</span>
+                                <span class="tool-tag">Intégration AD (Windows / Linux / macOS)</span>
                             </div>
                         </div>
 
@@ -951,6 +1393,216 @@
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
                             </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Déploiement de postes clients Windows 10, Linux et macOS, adressage DHCP et jonction au domaine AD</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 2 Details -->
+                    <div class="level-heading mt-5">
+                        <span class="level-tag level-tag-n2">Niveau 2 · BUT 1 (S2)</span>
+                        <h4>Administrer un réseau</h4>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2101">
+                        <span class="detail-badge">AC 21.01</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Configurer et dépanner le routage dynamique dans un réseau</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Mettre en place, optimiser et dépanner des protocoles de routage dynamique (OSPF, RIP, BGP) dans une infrastructure multi-routeurs afin d'assurer la convergence et la résilience des chemins réseau.</p>
+                        </div>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Les comptes-rendus de TP et SAÉ du S2 (BUT 1) sur le routage dynamique seront ajoutés ici.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2102">
+                        <span class="detail-badge">AC 21.02</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Configurer et expliquer une politique simple de QoS et les fonctions de base de la sécurité d'un réseau</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Mise en place d'une politique de <strong>QoS</strong> priorisant le trafic vocal (VLAN 54) et déploiement des fonctions de sécurité réseau sur équipements Cisco : accès distant chiffré <strong>SSH/RSA</strong>, filtrage inter-VLAN par <strong>ACL étendues</strong> (<code>ACL_IT</code>, <code>ACL_USERS</code>, <code>ACL_TELEPHONIE</code>, <code>ACL_VIDEO</code>) et contre-mesures <strong>VLAN Hopping</strong> (isolation des ports inutilisés dans <code>VLAN_INUTILE</code> avec <code>shutdown</code>).</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-warning"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Politique QoS VoIP, SSH/RSA, ACL étendues et sécurisation contre le VLAN Hopping</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2103">
+                        <span class="detail-badge">AC 21.03</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Déployer des postes clients et des solutions virtualisées adaptées à une situation donnée</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Déploiement sous <strong>VirtualBox</strong> de 6 machines virtuelles aux rôles différenciés (Windows Server 2016, Ubuntu Linux, Asterisk, Windows 10, macOS), intégration des postes clients multi-OS au domaine Active Directory avec lecteurs réseau automatiques et conteneurisation des services applicatifs sous <strong>Docker</strong>.</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-warning"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Infrastructure virtualisée VirtualBox (6 VMs), Docker et intégration de postes clients multi-OS</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2104">
+                        <span class="detail-badge">AC 21.04</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Déployer des services réseaux avancés</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Installation et interconnexion de services réseaux complets : <strong>Active Directory (AD DS)</strong>, <strong>DNS</strong>, <strong>DHCP</strong> multi-VLAN avec réservations, <strong>GPO</strong> et partage de fichiers, serveur <strong>TFTP</strong> de sauvegarde Cisco, serveur <strong>Asterisk</strong> (SIP/trunks), serveur IoT <strong>ChirpStack</strong> et broker <strong>MQTT</strong>.</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-warning"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Services AD DS, DNS, DHCP, GPO, TFTP, Asterisk, ChirpStack et MQTT</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2105">
+                        <span class="detail-badge">AC 21.05</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Identifier les réseaux opérateurs et l'architecture d'Internet</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Comprendre l'organisation hiérarchique d'Internet (systèmes autonomes AS, routage inter-domaine BGP, points d'échange IXP, réseaux d'accès et de collecte des opérateurs).</p>
+                        </div>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Les comptes-rendus du S2 (BUT 1) consacrés aux réseaux opérateurs et à l'architecture d'Internet seront ajoutés ici.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2106">
+                        <span class="detail-badge">AC 21.06</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Travailler en équipe pour développer ses compétences professionnelles</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Réalisation du projet Pépinière au sein d'une équipe de 5 étudiants : répartition claire des missions via une <strong>matrice RACI</strong>, suivi d'avancement sur <strong>diagramme de Gantt</strong> et journal de bord, entraide technique entre pôles et livraison coordonnée de l'infrastructure finale.</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-warning"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Travail d'équipe à 5, matrice RACI, diagramme de Gantt et journal de bord</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 3 Details -->
+                    <div class="level-heading mt-5">
+                        <span class="level-tag level-tag-n3">Niveau 3 · BUT 2 (S3)</span>
+                        <h4>Concevoir un réseau</h4>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3101">
+                        <span class="detail-badge">AC 31.01</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Concevoir un projet de réseau informatique d'une entreprise en intégrant les problématiques de haute disponibilité, de QoS, de sécurité et de supervision</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3102">
+                        <span class="detail-badge">AC 31.02</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Réaliser la documentation technique de ce projet</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3103">
+                        <span class="detail-badge">AC 31.03</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Réaliser une maquette de démonstration du projet</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3104">
+                        <span class="detail-badge">AC 31.04</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Défendre/argumenter un projet</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3105">
+                        <span class="detail-badge">AC 31.05</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Communiquer avec les acteurs du projet</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3106">
+                        <span class="detail-badge">AC 31.06</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Gérer le projet et les différentes étapes de sa mise en œuvre en respectant les délais</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
                         </div>
                     </div>
 

@@ -6,8 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
     <title>Détails Compétence Connecter - Regis Japhet</title>
     <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
     <link href="css/styles.css" rel="stylesheet" />
     
     <style>
@@ -24,8 +23,110 @@
 
         body {
             background: var(--bg-gradient);
-            font-family: 'Muli', sans-serif;
+            font-family: 'Inter', sans-serif;
             color: #1e293b;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            text-transform: none;
+            letter-spacing: -0.02em;
+        }
+
+        #sideNav {
+            background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 4px 0 24px rgba(15, 23, 42, 0.18);
+        }
+
+        .sidebar-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem 1rem;
+        }
+
+        .sidebar-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 0.7rem;
+        }
+
+        .sidebar-name {
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.94rem;
+            line-height: 1.25;
+        }
+
+        .sidebar-role {
+            color: #94a3b8;
+            font-size: 0.74rem;
+            margin-top: 0.2rem;
+        }
+
+        #sideNav .navbar-nav {
+            width: 100%;
+            padding: 0 0.8rem;
+        }
+
+        #sideNav .nav-section-label {
+            color: #64748b;
+            font-size: 0.66rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 0.7rem 0.75rem 0.25rem;
+            text-align: left;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link {
+            color: #cbd5e1;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: none;
+            letter-spacing: 0;
+            padding: 0.48rem 0.8rem;
+            border-radius: 9px;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: var(--transition);
+            text-align: left;
+            margin-bottom: 0.14rem;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            color: #ffffff;
+            background: var(--primary-color);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+        }
+
+        .sidebar-comp-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            flex-shrink: 0;
         }
 
         .resume-section-content {
@@ -392,19 +493,164 @@
         .evidence-img-container:hover .evidence-overlay {
             opacity: 1;
         }
+
+        .ce-meta-box {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin-top: 1.75rem;
+        }
+
+        .ce-meta-box h6 {
+            color: #93c5fd;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.78rem;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.65rem;
+        }
+
+        .ce-meta-box ul {
+            margin-bottom: 0;
+            padding-left: 1.2rem;
+            font-size: 0.92rem;
+            opacity: 0.92;
+        }
+
+        .level-nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .level-pill {
+            background: #ffffff;
+            color: #1e293b;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 999px;
+            padding: 0.55rem 1.25rem;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .level-pill:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-hover);
+            background: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .level-heading {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .level-heading h4 {
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0;
+            font-size: 1.3rem;
+        }
+
+        .level-tag {
+            background: var(--primary-color);
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.78rem;
+            padding: 0.3rem 0.85rem;
+            border-radius: 30px;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .level-tag-n2 {
+            background: #1d4ed8;
+        }
+
+        .level-tag-n3 {
+            background: #1e3a8a;
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            margin-left: 0.65rem;
+            vertical-align: middle;
+        }
+
+        .status-pill-progress {
+            background: #dbeafe;
+            color: #1e40af;
+            border: 1px solid #93c5fd;
+        }
+
+        .status-pill-upcoming {
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+        }
+
+        .pending-proof-box {
+            background: #f8fafc;
+            border: 1.5px dashed #cbd5e1;
+            border-radius: 12px;
+            padding: 1.15rem 1.35rem;
+            color: #475569;
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
     </style>
 </head>
 
 <body id="page-top">
     <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-        <a class="navbar-brand js-scroll-trigger" href="index.html">
-            <span class="d-block d-lg-none">Regis Japhet</span>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+        <a class="navbar-brand" href="index.html">
+            <span class="d-block d-lg-none fw-bold">Regis Japhet</span>
+            <div class="d-none d-lg-flex sidebar-profile">
+                <div class="sidebar-avatar">RJ</div>
+                <div class="sidebar-name">Regis Japhet</div>
+                <div class="sidebar-role">Compétence · Connecter</div>
+            </div>
         </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link" href="index.html">Retour Accueil</a></li>
-                <li class="nav-item"><a class="nav-link" href="index.html#compétences">Mes Compétences</a></li>
+                <li class="nav-section-label">Site</li>
+                <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="projets.html"><i class="fa-solid fa-layer-group"></i> Projets</a></li>
+
+                <li class="nav-section-label">Cette page</li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-1"><i class="fa-solid fa-1"></i> Niveau 1 (BUT 1 - S1)</a></li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-2"><i class="fa-solid fa-2"></i> Niveau 2 (BUT 1 - S2)</a></li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-3"><i class="fa-solid fa-3"></i> Niveau 3 (BUT 2 - S3)</a></li>
+
+                <li class="nav-section-label">Compétences BUT</li>
+                <li class="nav-item"><a class="nav-link" href="administrer.html"><span class="sidebar-comp-dot" style="background: #f59e0b;"></span> Administrer</a></li>
+                <li class="nav-item"><a class="nav-link active" href="connecter.html"><span class="sidebar-comp-dot" style="background: #ffffff;"></span> Connecter</a></li>
+                <li class="nav-item"><a class="nav-link" href="programmer.html"><span class="sidebar-comp-dot" style="background: #06b6d4;"></span> Programmer</a></li>
+                <li class="nav-item"><a class="nav-link" href="rapprocher.html"><span class="sidebar-comp-dot" style="background: #65a30d;"></span> Rapprocher</a></li>
+                <li class="nav-item"><a class="nav-link" href="unifier.html"><span class="sidebar-comp-dot" style="background: #60a5fa;"></span> Unifier</a></li>
             </ul>
         </div>
     </nav>
@@ -418,15 +664,51 @@
                 <div class="competence-header">
                     <h1>Connecter</h1>
                     <p>
-                        Déployer des architectures réseaux de communication et maîtriser l'ingénierie physique du signal. 
-                        Ce pôle certifie une double expertise en configuration de systèmes de télécommunications/ToIP et en étude physique approfondie de la transmission de données (cuivre et fibre).
+                        <strong>Connecter les entreprises et les usagers.</strong> Déployer des architectures réseaux de communication et maîtriser l'ingénierie physique du signal.
+                        Ce pôle couvre les transmissions guidées et sans fil, les systèmes de ToIP, les accès distants sécurisés et le déploiement de réseaux d'accès opérateurs et d'entreprise.
                     </p>
+                    <div class="row g-3 mt-1">
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-briefcase me-1"></i> Situations professionnelles</h6>
+                                <ul>
+                                    <li>Déploiement des supports et systèmes de transmission</li>
+                                    <li>Mise en service et administration des équipements d'accès fixe ou mobile d'un opérateur de télécommunications</li>
+                                    <li>Déploiement et administration des accès sans fil pour l'entreprise</li>
+                                    <li>Déploiement des systèmes de communications</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-check-double me-1"></i> Composantes essentielles (CE)</h6>
+                                <ul>
+                                    <li><strong>CE2.01</strong> : en communiquant avec le client et les différents acteurs impliqués, parfois en anglais</li>
+                                    <li><strong>CE2.02</strong> : en faisant preuve d'une démarche scientifique</li>
+                                    <li><strong>CE2.03</strong> : en choisissant les solutions et technologies adaptées</li>
+                                    <li><strong>CE2.04</strong> : en proposant des solutions respectueuses de l'environnement</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Level Navigation -->
+                <div class="level-nav-pills">
+                    <a href="#niveau-1" class="level-pill"><i class="fa-solid fa-1 me-2"></i>Niveau 1 (BUT 1 · S1) : Découvrir les transmissions et la ToIP</a>
+                    <a href="#niveau-2" class="level-pill"><i class="fa-solid fa-2 me-2"></i>Niveau 2 (BUT 1 · S2) : Composantes des solutions de connexion</a>
+                    <a href="#niveau-3" class="level-pill"><i class="fa-solid fa-3 me-2"></i>Niveau 3 (BUT 2 · S3) : Déployer une solution de connexion ou communication sur IP</a>
                 </div>
 
                 <!-- AC Grid Showcase -->
                 <div class="ac-grid-container">
                     <h3 class="mb-4 fw-bold" style="color: #0f172a;">Apprentissages Critiques (AC)</h3>
                     <p class="text-muted mb-4">Cliquez sur un apprentissage critique pour faire défiler la page et voir ses preuves et détails techniques correspondants.</p>
+
+                    <div class="level-heading" id="niveau-1">
+                        <span class="level-tag">Niveau 1 · BUT 1 (S1)</span>
+                        <h4>Découvrir les transmissions et la ToIP</h4>
+                    </div>
                     
                     <div class="row g-4">
                         <!-- AC 12.01 -->
@@ -484,11 +766,102 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- Niveau 2 Grid -->
+                    <div class="level-heading mt-5" id="niveau-2">
+                        <span class="level-tag level-tag-n2">Niveau 2 · BUT 1 (S2)</span>
+                        <h4>Maîtriser les différentes composantes des solutions de connexion des entreprises et des usagers</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2201')">
+                                <span class="ac-badge">AC22.01</span>
+                                <h4>Déployer et caractériser des systèmes de transmissions complexes</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2202')">
+                                <span class="ac-badge">AC22.02</span>
+                                <h4>Mettre en place un accès distant sécurisé</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2203')">
+                                <span class="ac-badge">AC22.03</span>
+                                <h4>Mettre en place une connexion multi-site via un réseau opérateur</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2204')">
+                                <span class="ac-badge">AC22.04</span>
+                                <h4>Déployer des réseaux d'accès des opérateurs</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2205')">
+                                <span class="ac-badge">AC22.05</span>
+                                <h4>Capacité à questionner un cahier des charges RT</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 3 Grid -->
+                    <div class="level-heading mt-5" id="niveau-3">
+                        <span class="level-tag level-tag-n3">Niveau 3 · BUT 2 (S3)</span>
+                        <h4>Déployer une solution de connexion ou de communication sur IP</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3201')">
+                                <span class="ac-badge">AC32.01</span>
+                                <h4>Déployer un système de communication pour l'entreprise</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3202')">
+                                <span class="ac-badge">AC32.02</span>
+                                <h4>Déployer un réseau d'accès sans fil pour le réseau d'entreprise en intégrant les enjeux de la sécurité</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3203')">
+                                <span class="ac-badge">AC32.03</span>
+                                <h4>Déployer un réseau d'accès fixe ou mobile pour un opérateur de télécommunications en intégrant la sécurité</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3204')">
+                                <span class="ac-badge">AC32.04</span>
+                                <h4>Permettre aux collaborateurs de se connecter de manière sécurisée au système d'information de l'entreprise</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3205')">
+                                <span class="ac-badge">AC32.05</span>
+                                <h4>Collaborer en mode projet en français et en anglais</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Detailed sections -->
                 <h2 class="detail-section-title">Dossier de Preuves Détaillé</h2>
                 <div class="ac-details-list">
+
+                    <div class="level-heading">
+                        <span class="level-tag">Niveau 1 · BUT 1 (S1)</span>
+                        <h4>Découvrir les transmissions et la ToIP</h4>
+                    </div>
                     
                     <!-- Detail AC12.01 -->
                     <div class="ac-detail-card" id="AC1201">
@@ -506,10 +879,17 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Dans le volet Télécommunications du projet Pépinière, j'ai analysé des signaux radiofréquences réels à l'aide du logiciel <strong>SDRSharp</strong> (démodulation FM à 103,7 MHz puis observation en mode <em>Waterfall</em> des trames LoRa à 868,1 MHz) et d'un <strong>analyseur de spectre à balayage (GSP-730)</strong> en mode <em>Peak Hold</em> (span 2 MHz centré sur 868 MHz) : mesure de la puissance reçue (<strong>RSSI = -42,9 dBm</strong>), du bruit (<strong>-84,2 dBm</strong>) et calcul du rapport signal sur bruit (<strong>SNR = +41,9 dB</strong>), confirmant une marge de liaison d'environ 80 dB.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Oscilloscope de précision</span>
                                 <span class="tool-tag">Générateur basse fréquence (GBF)</span>
+                                <span class="tool-tag">Analyseur de spectre GSP-730 (Peak Hold)</span>
+                                <span class="tool-tag">SDRSharp (Waterfall & FM/LoRa)</span>
                                 <span class="tool-tag">Diviseur de tension</span>
                                 <span class="tool-tag">Interprétation de signaux périodiques</span>
                             </div>
@@ -540,6 +920,16 @@
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
                             </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Analyse spectrale LoRa (868 MHz) sous SDRSharp et GSP-730 (Peak Hold, RSSI, SNR)</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
                         </div>
                     </div>
 
@@ -559,11 +949,17 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Le projet Pépinière approfondit la caractérisation de systèmes de transmission en étudiant la technologie sans fil <strong>LoRa / LoRaWAN</strong> sur la bande libre ISM 868 MHz : modulation <strong>CSS (Chirp Spread Spectrum)</strong>, multiplexages FDM/TDM, orthogonalité des <em>Spreading Factors</em> (SF7 à SF12) et contrainte de <em>Duty Cycle</em> (1 %). L'étude de portée entre 0,5 km (RSSI -68 dBm, SNR +13,5 dB) et 2,5 km (RSSI -116 dBm, SNR -6 dB en SF7BW125, atténuation de 48 dB) démontre la capacité de démodulation sous le bruit jusqu'aux seuils limites (-7,5 dB et -123 dBm).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Séries de Fourier & Harmoniques</span>
                                 <span class="tool-tag">Calcul du décibel (dB)</span>
                                 <span class="tool-tag">Analyse spectrale fréquentielle</span>
+                                <span class="tool-tag">Modulation LoRa CSS & Budget de liaison</span>
                                 <span class="tool-tag">Caractérisation de lignes</span>
                             </div>
                         </div>
@@ -589,6 +985,16 @@
                                     <div class="proof-file-info">
                                         <span class="proof-file-name">Rapport Séance TP4</span>
                                         <span class="proof-file-size">PDF | Filtres passe-bas/passe-haut et modélisation</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Caractérisation LoRa/LoRaWAN (CSS, FDM/TDM, SF7-SF12), calcul d'atténuation (48 dB) et budget de liaison</span>
                                     </div>
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
@@ -630,11 +1036,17 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Au-delà de la simulation, le projet Pépinière a permis le déploiement physique réel de l'infrastructure de l'entreprise : brassage des câbles <strong>RJ45</strong>, raccordement des commutateurs, du routeur, des téléphones IP et des caméras, identification et étiquetage des ports suivis de tests de connectivité initiaux. Nous avons également mis en place une chaîne de transmission sans fil IoT complète (<strong>Arduino Sensor Kit + LA66 LoRaWAN Shield</strong>, capteur de température/humidité, passerelle LoRaWAN et serveur <strong>ChirpStack</strong>).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Matlab / Simulink</span>
                                 <span class="tool-tag">Propagation d'impulsions (100m)</span>
-                                <span class="tool-tag">Câbles Ethernet Cat6 U-UTP</span>
+                                <span class="tool-tag">Câbles Ethernet Cat6 / Brassage RJ45</span>
+                                <span class="tool-tag">Chaîne IoT LoRaWAN (LA66 & ChirpStack)</span>
                                 <span class="tool-tag">Paramètres primaires (r, c, l, Zc)</span>
                             </div>
                         </div>
@@ -674,6 +1086,16 @@
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
                             </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Montage physique, brassage/étiquetage RJ45 et déploiement de la liaison sans fil IoT LoRaWAN</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
                         </div>
 
                         <div class="evidence-screenshots-header">
@@ -705,10 +1127,17 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Ce projet valide pleinement la compétence ToIP grâce à la mise en œuvre d'une infrastructure téléphonique complète basée sur un serveur <strong>Asterisk</strong> (VM Linux) et deux téléphones IP de constructeurs distincts (<strong>Cisco</strong> et <strong>Fanvil</strong>) : isolation sur un <strong>VLAN Voix dédié (VLAN 54)</strong>, réservations d'adresses IP DHCP et provisioning <strong>TFTP</strong>, mise en place d'une politique de <strong>Qualité de Service (QoS)</strong> priorisant la voix, création des comptes SIP et du plan de numérotation, ainsi que configuration de <strong>trunks SIP</strong> d'interconnexion avec le réseau téléphonique mutualisé de la pépinière.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Virtualisation d'OS voix</span>
-                                <span class="tool-tag">Postes IP & Asterisk VoIP</span>
+                                <span class="tool-tag">Postes IP Cisco & Fanvil</span>
+                                <span class="tool-tag">Serveur Asterisk & Trunks SIP</span>
+                                <span class="tool-tag">VLAN Voix (54) & QoS</span>
                                 <span class="tool-tag">Cisco Router WAN Serial CLI</span>
                                 <span class="tool-tag">Liaisons d'horloge (clock rate)</span>
                             </div>
@@ -739,6 +1168,16 @@
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
                             </div>
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Infrastructure ToIP Asterisk, téléphones Cisco/Fanvil, VLAN 54, QoS et trunks SIP d'interconnexion</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
                         </div>
                     </div>
 
@@ -758,11 +1197,18 @@
                         </div>
 
                         <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Mené en équipe de 5 étudiants dans un cadre professionnel simulé, le projet Pépinière contribue fortement à la communication technique et à la gestion de projet : répartition des responsabilités via une <strong>matrice RACI</strong>, planification par <strong>diagramme de Gantt</strong>, tenue d'un journal de bord, conception du schéma global d'infrastructure sur <strong>Draw.io</strong>, rédaction d'un <strong>rapport final d'évaluation complet</strong> et réalisation de livrables en <strong>anglais technique</strong> (site web en anglais, fiche technique produit, appel téléphonique et e-mail professionnel).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
                             <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils & Technologies</h6>
                             <div class="tools-container">
                                 <span class="tool-tag">Comptes Rendus de synthèse</span>
+                                <span class="tool-tag">Matrice RACI & Diagramme de Gantt</span>
                                 <span class="tool-tag">Spécifications techniques</span>
                                 <span class="tool-tag">Draw.io (Maquettage logique)</span>
+                                <span class="tool-tag">Anglais technique</span>
                                 <span class="tool-tag">Esprit de Synthèse</span>
                             </div>
                         </div>
@@ -772,7 +1218,7 @@
                         </div>
                         
                         <div class="row">
-                            <div class="col-lg-12">
+                            <div class="col-lg-6">
                                 <a href="CR/SAE_12_CR_finale.ipynb" class="proof-file-btn" target="_blank">
                                     <i class="fa-solid fa-folder-open text-warning fa-2x"></i>
                                     <div class="proof-file-info">
@@ -782,6 +1228,181 @@
                                     <i class="fa-solid fa-download btn-arrow"></i>
                                 </a>
                             </div>
+                            <div class="col-lg-6">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Matrice RACI, diagramme de Gantt, schéma Draw.io, rapport final et anglais technique</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 2 Details -->
+                    <div class="level-heading mt-5">
+                        <span class="level-tag level-tag-n2">Niveau 2 · BUT 1 (S2)</span>
+                        <h4>Maîtriser les différentes composantes des solutions de connexion des entreprises et des usagers</h4>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2201">
+                        <span class="detail-badge">AC 22.01</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Déployer et caractériser des systèmes de transmissions complexes</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Déploiement et caractérisation complète d'un système de transmission sans fil <strong>LoRa / LoRaWAN</strong> (Arduino LA66, passerelle, serveur ChirpStack) : analyse spectrale sous <strong>SDRSharp</strong> et <strong>GSP-730</strong> (mode <em>Peak Hold</em>), étude de la modulation <strong>CSS</strong>, du multiplexage FDM/TDM, de l'orthogonalité des <em>Spreading Factors</em> (SF7–SF12) et calcul du budget de liaison entre 0,5 km et 2,5 km (atténuation de 48 dB).</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-primary"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Chaîne LoRaWAN, analyse spectrale SDRSharp/GSP-730 et caractérisation RF longue portée</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2202">
+                        <span class="detail-badge">AC 22.02</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Mettre en place un accès distant sécurisé</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Configuration de l'accès d'administration distant sécurisé par protocole <strong>SSH</strong> (clés RSA, comptes locaux, lignes VTY restreintes à SSH) sur le routeur et les commutateurs Cisco, avec résolution des problèmes de négociation de clés de chiffrement.</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-primary"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Sécurisation des accès distants SSH/RSA sur équipements Cisco</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2203">
+                        <span class="detail-badge">AC 22.03</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Mettre en place une connexion multi-site via un réseau opérateur</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Interconnecter plusieurs sites géographiquement distants d'une entreprise à travers une infrastructure opérateur (MPLS, tunnels VPN site-à-site, routage WAN).</p>
+                        </div>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Les comptes-rendus de TP et SAÉ du S2 (BUT 1) sur les connexions multi-sites seront ajoutés ici.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2204">
+                        <span class="detail-badge">AC 22.04</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Déployer des réseaux d'accès des opérateurs</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Mettre en service et configurer des équipements de boucle locale et d'accès fixe ou mobile (optique FTTH/GPON, accès radio/cellulaire) pour raccorder les abonnés au réseau de l'opérateur.</p>
+                        </div>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Les comptes-rendus du S2 (BUT 1) consacrés aux réseaux d'accès opérateurs seront ajoutés ici.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC2205">
+                        <span class="detail-badge">AC 22.05</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-check-circle"></i> BUT 1 · S2</span>
+                        <h3>Capacité à questionner un cahier des charges RT</h3>
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Contribution du Projet Pépinière</h6>
+                            <p>Analyse approfondie du cahier des charges d'implantation d'une entreprise dans une pépinière : identification des contraintes réseau, téléphonie, sécurité, IoT et services web, formalisation de l'architecture sur <strong>Draw.io</strong> et validation des choix techniques face aux exigences métier.</p>
+                        </div>
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield text-primary"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Étude des besoins, respect du cahier des charges et conception d'architecture Draw.io</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 3 Details -->
+                    <div class="level-heading mt-5">
+                        <span class="level-tag level-tag-n3">Niveau 3 · BUT 2 (S3)</span>
+                        <h4>Déployer une solution de connexion ou de communication sur IP</h4>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3201">
+                        <span class="detail-badge">AC 32.01</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Déployer un système de communication pour l'entreprise</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3202">
+                        <span class="detail-badge">AC 32.02</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Déployer un réseau d'accès sans fil pour le réseau d'entreprise en intégrant les enjeux de la sécurité</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3203">
+                        <span class="detail-badge">AC 32.03</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Déployer un réseau d'accès fixe ou mobile pour un opérateur de télécommunications en intégrant la sécurité</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3204">
+                        <span class="detail-badge">AC 32.04</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Permettre aux collaborateurs de se connecter de manière sécurisée au système d'information de l'entreprise</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
+                        </div>
+                    </div>
+
+                    <div class="ac-detail-card" id="AC3205">
+                        <span class="detail-badge">AC 32.05</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Collaborer en mode projet en français et en anglais</h3>
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-folder-open fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 3 (BUT 2 · S3) — les preuves et projets seront ajoutés au fil du semestre.</span>
                         </div>
                     </div>
 

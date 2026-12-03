@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Détails Compétence Unifier - Regis Japhet</title>
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+
+    <style>
+        :root {
+            --primary-color: #1e3a8a; /* Navy Blue ROM */
+            --primary-hover: #0d2159;
+            --accent-color: #dbeafe;
+            --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            --card-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            --card-hover-shadow: 0 20px 35px rgba(30, 58, 138, 0.14);
+            --border-radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body {
+            background: var(--bg-gradient);
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            text-transform: none;
+            letter-spacing: -0.02em;
+        }
+
+        #sideNav {
+            background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 4px 0 24px rgba(15, 23, 42, 0.18);
+        }
+
+        .sidebar-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem 1rem;
+        }
+
+        .sidebar-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, #2563eb 0%, #1e3a8a 100%);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 0.7rem;
+        }
+
+        .sidebar-name {
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.94rem;
+            line-height: 1.25;
+        }
+
+        .sidebar-role {
+            color: #94a3b8;
+            font-size: 0.74rem;
+            margin-top: 0.2rem;
+        }
+
+        #sideNav .navbar-nav {
+            width: 100%;
+            padding: 0 0.8rem;
+        }
+
+        #sideNav .nav-section-label {
+            color: #64748b;
+            font-size: 0.66rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 0.7rem 0.75rem 0.25rem;
+            text-align: left;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link {
+            color: #cbd5e1;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: none;
+            letter-spacing: 0;
+            padding: 0.48rem 0.8rem;
+            border-radius: 9px;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: var(--transition);
+            text-align: left;
+            margin-bottom: 0.14rem;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            color: #ffffff;
+            background: var(--primary-color);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+        }
+
+        .sidebar-comp-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .resume-section-content {
+            padding-top: 5rem !important;
+            padding-bottom: 5rem !important;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .competence-header {
+            background: linear-gradient(135deg, #0d2159 0%, #0f172a 100%);
+            color: white;
+            border-radius: var(--border-radius);
+            padding: 3rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            border-left: 6px solid #60a5fa;
+        }
+
+        .competence-header h1 {
+            font-weight: 800;
+            font-size: 2.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .competence-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 850px;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        .ce-meta-box {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin-top: 1.75rem;
+        }
+
+        .ce-meta-box h6 {
+            color: #93c5fd;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.78rem;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.65rem;
+        }
+
+        .ce-meta-box ul {
+            margin-bottom: 0;
+            padding-left: 1.2rem;
+            font-size: 0.92rem;
+            opacity: 0.92;
+        }
+
+        .level-nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .level-pill {
+            background: #ffffff;
+            color: #1e293b;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 999px;
+            padding: 0.55rem 1.25rem;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .level-pill:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-hover);
+            background: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .level-heading {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .level-heading h4 {
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0;
+            font-size: 1.3rem;
+        }
+
+        .level-tag {
+            background: var(--primary-color);
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.78rem;
+            padding: 0.3rem 0.85rem;
+            border-radius: 30px;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .level-tag-secondary {
+            background: #0d2159;
+        }
+
+        .ac-grid-container {
+            margin-bottom: 4rem;
+        }
+
+        .ac-grid-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.85);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            position: relative;
+        }
+
+        .ac-grid-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--card-hover-shadow);
+            border-color: rgba(30, 58, 138, 0.35);
+        }
+
+        .ac-grid-card .ac-badge {
+            background: rgba(30, 58, 138, 0.1);
+            color: #1e3a8a;
+            font-weight: 800;
+            padding: 0.35rem 0.85rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            width: fit-content;
+            margin-bottom: 1.25rem;
+            border: 1px solid rgba(30, 58, 138, 0.18);
+            letter-spacing: 0.05em;
+        }
+
+        .ac-grid-card h4 {
+            font-size: 1.08rem;
+            font-weight: 700;
+            line-height: 1.5;
+            color: #0f172a;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .ac-grid-card .explore-link {
+            color: #1e3a8a;
+            font-weight: 800;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: auto;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+
+        .ac-grid-card .explore-link i {
+            transition: var(--transition);
+        }
+
+        .ac-grid-card:hover .explore-link i {
+            transform: translateX(6px);
+        }
+
+        .detail-section-title {
+            font-weight: 800;
+            font-size: 2.25rem;
+            color: #0f172a;
+            margin-top: 4rem;
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .detail-section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 70px;
+            height: 4px;
+            background: var(--primary-color);
+            border-radius: 2px;
+        }
+
+        .ac-detail-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: var(--border-radius);
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+            position: relative;
+            border-top: 4px solid #e2e8f0;
+        }
+
+        .ac-detail-card:hover {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+        }
+
+        .ac-detail-card.highlight-pulse {
+            animation: highlightPulse 2.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        @keyframes highlightPulse {
+            0% {
+                box-shadow: 0 0 0 0px rgba(30, 58, 138, 0.6);
+                border-color: rgba(30, 58, 138, 0.6);
+                border-top-color: rgba(30, 58, 138, 0.9);
+            }
+            50% {
+                box-shadow: 0 0 0 20px rgba(30, 58, 138, 0);
+                border-color: rgba(30, 58, 138, 0.3);
+                border-top-color: rgba(30, 58, 138, 0.9);
+            }
+            100% {
+                box-shadow: var(--card-shadow);
+                border-color: #e2e8f0;
+                border-top-color: var(--primary-color);
+            }
+        }
+
+        .ac-detail-card .detail-badge {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0d2159 100%);
+            color: white;
+            font-weight: 800;
+            padding: 0.5rem 1.25rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 10px rgba(30, 58, 138, 0.22);
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.05em;
+        }
+
+        .ac-detail-card h3 {
+            font-weight: 800;
+            font-size: 1.55rem;
+            color: #0f172a;
+            margin-bottom: 1.75rem;
+            line-height: 1.4;
+        }
+
+        .ac-detail-info-block {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--primary-color);
+            border-right: 1px solid #e2e8f0;
+            border-top: 1px solid #e2e8f0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .ac-detail-info-block h6 {
+            font-weight: 800;
+            color: #475569;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .ac-detail-info-block p {
+            margin-bottom: 0;
+            color: #334155;
+            line-height: 1.6;
+            font-size: 0.98rem;
+        }
+
+        .tools-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .tool-tag {
+            background: #f1f5f9;
+            color: #334155;
+            font-weight: 700;
+            font-size: 0.82rem;
+            padding: 0.35rem 0.85rem;
+            border-radius: 30px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .proof-section-header {
+            font-weight: 800;
+            color: #0f172a;
+            font-size: 1.1rem;
+            margin-top: 1.75rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .proof-file-btn {
+            display: flex;
+            align-items: center;
+            padding: 1.25rem 1.5rem;
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 12px;
+            color: #1e293b;
+            text-decoration: none;
+            transition: var(--transition);
+            margin-bottom: 1rem;
+        }
+
+        .proof-file-btn:hover {
+            border-color: var(--primary-color);
+            background: rgba(30, 58, 138, 0.03);
+            color: #0f172a;
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+            text-decoration: none;
+        }
+
+        .proof-file-info {
+            margin-left: 1.25rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .proof-file-name {
+            font-weight: 750;
+            font-size: 0.98rem;
+            color: #0f172a;
+        }
+
+        .proof-file-size {
+            font-size: 0.8rem;
+            color: #64748b;
+            margin-top: 0.15rem;
+        }
+
+        .proof-file-btn .btn-arrow {
+            color: #94a3b8;
+            margin-left: auto;
+            transition: var(--transition);
+        }
+
+        .proof-file-btn:hover .btn-arrow {
+            color: var(--primary-color);
+            transform: translateX(3px);
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            margin-left: 0.65rem;
+            vertical-align: middle;
+        }
+
+        .status-pill-progress {
+            background: #dbeafe;
+            color: #1e3a8a;
+            border: 1px solid #93c5fd;
+        }
+
+        .status-pill-upcoming {
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+        }
+
+        .pending-proof-box {
+            background: #f8fafc;
+            border: 1.5px dashed #cbd5e1;
+            border-radius: 12px;
+            padding: 1.15rem 1.35rem;
+            color: #475569;
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+    <!-- Navigation-->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+        <a class="navbar-brand" href="index.html">
+            <span class="d-block d-lg-none fw-bold">Regis Japhet</span>
+            <div class="d-none d-lg-flex sidebar-profile">
+                <div class="sidebar-avatar">RJ</div>
+                <div class="sidebar-name">Regis Japhet</div>
+                <div class="sidebar-role">Compétence · Unifier</div>
+            </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav">
+                <li class="nav-section-label">Site</li>
+                <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="projets.html"><i class="fa-solid fa-layer-group"></i> Projets</a></li>
+
+                <li class="nav-section-label">Cette page</li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-1"><i class="fa-solid fa-1"></i> Niveau 1 (BUT 2 - S3)</a></li>
+                <li class="nav-item"><a class="nav-link" href="#niveau-2"><i class="fa-solid fa-2"></i> Niveau 2 (S4 / BUT 3)</a></li>
+
+                <li class="nav-section-label">Compétences BUT</li>
+                <li class="nav-item"><a class="nav-link" href="administrer.html"><span class="sidebar-comp-dot" style="background: #f59e0b;"></span> Administrer</a></li>
+                <li class="nav-item"><a class="nav-link" href="connecter.html"><span class="sidebar-comp-dot" style="background: #2563eb;"></span> Connecter</a></li>
+                <li class="nav-item"><a class="nav-link" href="programmer.html"><span class="sidebar-comp-dot" style="background: #06b6d4;"></span> Programmer</a></li>
+                <li class="nav-item"><a class="nav-link" href="rapprocher.html"><span class="sidebar-comp-dot" style="background: #65a30d;"></span> Rapprocher</a></li>
+                <li class="nav-item"><a class="nav-link active" href="unifier.html"><span class="sidebar-comp-dot" style="background: #ffffff;"></span> Unifier</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Content-->
+    <div class="container-fluid p-0">
+        <section class="resume-section">
+            <div class="resume-section-content">
+
+                <!-- Competence Header -->
+                <div class="competence-header">
+                    <h1>Unifier</h1>
+                    <p>
+                        <strong>Gérer les communications unifiées et la vidéo sur Internet</strong> (Parcours ROM — Réseaux Opérateurs et Multimédia, <strong>à partir du S3 en BUT 2</strong>).
+                        Ce pôle couvre le déploiement et l'administration des services de communication (ToIP, trunks SIP, QoS) ainsi que l'administration des services multimédias et vidéo d'entreprise.
+                    </p>
+                    <div class="row g-3 mt-1">
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-briefcase me-1"></i> Situations professionnelles</h6>
+                                <ul>
+                                    <li>Déploiement et administration des services de communication</li>
+                                    <li>Administration des services multimédia</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="ce-meta-box h-100">
+                                <h6><i class="fa-solid fa-check-double me-1"></i> Composantes essentielles (CE)</h6>
+                                <ul>
+                                    <li><strong>CE5.01</strong> : en automatisant la gestion réseau des communications</li>
+                                    <li><strong>CE5.02</strong> : en sécurisant les infrastructures</li>
+                                    <li><strong>CE5.03</strong> : en gérant les interconnexions</li>
+                                    <li><strong>CE5.04</strong> : en assurant une communication optimale avec le client</li>
+                                    <li><strong>CE5.05</strong> : en respectant les règles métiers et les délais</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Level Navigation -->
+                <div class="level-nav-pills">
+                    <a href="#niveau-1" class="level-pill"><i class="fa-solid fa-phone-volume me-2"></i>Niveau 1 (BUT 2 · S3) : Système de téléphonie de l'entreprise</a>
+                    <a href="#niveau-2" class="level-pill"><i class="fa-solid fa-video me-2"></i>Niveau 2 (BUT 2 · S4 / BUT 3) : Communications unifiées et services vidéo</a>
+                </div>
+
+                <!-- AC Grid Showcase -->
+                <div class="ac-grid-container">
+                    <h3 class="mb-2 fw-bold" style="color: #0f172a;">Apprentissages Critiques (AC)</h3>
+                    <p class="text-muted mb-4">Cette compétence de spécialité (Parcours ROM) débute au <strong>semestre 3 (BUT 2)</strong>. Cliquez sur un apprentissage critique pour accéder directement à ses détails.</p>
+
+                    <!-- Niveau 1 -->
+                    <div class="level-heading" id="niveau-1">
+                        <span class="level-tag">Niveau 1 · BUT 2 (S3)</span>
+                        <h4>Mettre en œuvre le système de téléphonie de l'entreprise</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2501ROM')">
+                                <span class="ac-badge">AC25.01ROM</span>
+                                <h4>Choisir une architecture et déployer des services de ToIP</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2502ROM')">
+                                <span class="ac-badge">AC25.02ROM</span>
+                                <h4>Administrer un service de téléphonie pour l'entreprise</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC2503ROM')">
+                                <span class="ac-badge">AC25.03ROM</span>
+                                <h4>Mettre en place une politique de QoS pour les applications</h4>
+                                <div class="explore-link">Preuves &amp; Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Niveau 2 -->
+                    <div class="level-heading mt-5" id="niveau-2">
+                        <span class="level-tag level-tag-secondary">Niveau 2 · BUT 2 (S4) / BUT 3</span>
+                        <h4>Administrer les communications unifiées et les services vidéo de l'entreprise</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-12">
+                            <div class="ac-grid-card" onclick="scrollToAC('AC3501ROM')">
+                                <span class="ac-badge">AC35.01ROM</span>
+                                <h4>Administrer les services multimédias pour une entreprise</h4>
+                                <div class="explore-link">Détails <i class="fa-solid fa-arrow-right"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detailed sections -->
+                <h2 class="detail-section-title">Dossier de Preuves Détaillé</h2>
+                <div class="ac-details-list">
+
+                    <div class="level-heading">
+                        <span class="level-tag">Niveau 1 · BUT 2 (S3)</span>
+                        <h4>Mettre en œuvre le système de téléphonie de l'entreprise</h4>
+                    </div>
+
+                    <!-- AC25.01ROM -->
+                    <div class="ac-detail-card" id="AC2501ROM">
+                        <span class="detail-badge">AC25.01ROM</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Choisir une architecture et déployer des services de ToIP</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Sélectionner et déployer une architecture de téléphonie sur IP adaptée aux besoins d'une entreprise (IPBX, terminaux IP hétérogènes, VLAN dédié à la voix, provisioning et interconnexion SIP).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Bases acquises en S2 (Projet Pépinière — préparation S3)</h6>
+                            <p>Dans le cadre du projet Pépinière, nous avons conçu et déployé une architecture ToIP complète reposant sur un serveur <strong>Asterisk</strong> hébergé sur VM Linux (<code>192.168.86.10</code>) et deux postes IP de constructeurs différents (<strong>Cisco</strong> et <strong>Fanvil</strong>), isolés sur un <strong>VLAN Voix dédié (VLAN 54)</strong> avec réservations DHCP et provisioning via serveur <strong>TFTP</strong>.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils &amp; Technologies</h6>
+                            <div class="tools-container">
+                                <span class="tool-tag">IPBX Asterisk (Linux)</span>
+                                <span class="tool-tag">Téléphones IP Cisco &amp; Fanvil</span>
+                                <span class="tool-tag">VLAN Voix (54)</span>
+                                <span class="tool-tag">Réservations DHCP &amp; Provisioning TFTP</span>
+                            </div>
+                        </div>
+
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield" style="color: var(--primary-color);"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Architecture ToIP Asterisk, terminaux Cisco/Fanvil, VLAN Voix 54 et provisioning DHCP/TFTP</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AC25.02ROM -->
+                    <div class="ac-detail-card" id="AC2502ROM">
+                        <span class="detail-badge">AC25.02ROM</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Administrer un service de téléphonie pour l'entreprise</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Configurer les comptes utilisateurs SIP, gérer le plan de numérotation interne et externe, interconnecter l'IPBX via des trunks SIP et évaluer la sécurité des communications VoIP (signalisation SIP et flux RTP).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Bases acquises en S2 (Projet Pépinière — préparation S3)</h6>
+                            <p>Administration complète du serveur <strong>Asterisk</strong> : création des comptes SIP pour les postes internes, mise en place d'un plan de numérotation interne/externe, configuration de <strong>trunks SIP</strong> assurant l'interconnexion avec le serveur téléphonique mutualisé de la pépinière (<code>10.0.0.3</code>), cloisonnement du VLAN Téléphonie par <strong>ACL_TELEPHONIE</strong> et audit de confidentialité des flux <strong>RTP</strong> (script Python de reconstruction audio démontrant la nécessité de sécuriser la VoIP).</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils &amp; Technologies</h6>
+                            <div class="tools-container">
+                                <span class="tool-tag">Comptes SIP &amp; Plan de numérotation</span>
+                                <span class="tool-tag">Trunks SIP d'interconnexion</span>
+                                <span class="tool-tag">ACL_TELEPHONIE (Sécurité VoIP)</span>
+                                <span class="tool-tag">Analyse de flux RTP (Wireshark / Python)</span>
+                            </div>
+                        </div>
+
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield" style="color: var(--primary-color);"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Comptes SIP, plan de numérotation, trunks SIP vers la pépinière et analyse de sécurité RTP</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AC25.03ROM -->
+                    <div class="ac-detail-card" id="AC2503ROM">
+                        <span class="detail-badge">AC25.03ROM</span>
+                        <span class="status-pill status-pill-progress"><i class="fa-solid fa-spinner"></i> En cours (BUT 2 · S3)</span>
+                        <h3>Mettre en place une politique de QoS pour les applications</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Classifier, marquer et prioriser les flux sensibles au délai et à la gigue (voix, vidéo, flux critiques) afin de garantir une qualité de service constante sur l'infrastructure réseau.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-building-shield"></i> Bases acquises en S2 (Projet Pépinière — préparation S3)</h6>
+                            <p>Mise en œuvre d'une politique de <strong>Qualité de Service (QoS)</strong> dédiée à la téléphonie sur IP dans le réseau de l'entreprise : isolation du trafic vocal sur le VLAN 54 et priorisation des paquets voix par rapport aux autres flux de données afin de limiter la latence, les coupures et la dégradation audio lors des appels.</p>
+                        </div>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-screwdriver-wrench"></i> Outils &amp; Technologies</h6>
+                            <div class="tools-container">
+                                <span class="tool-tag">Politique QoS VoIP</span>
+                                <span class="tool-tag">Priorisation des paquets voix</span>
+                                <span class="tool-tag">Segmentation VLAN Voix / Vidéo</span>
+                                <span class="tool-tag">Limitation latence &amp; gigue</span>
+                            </div>
+                        </div>
+
+                        <div class="proof-section-header">
+                            <i class="fa-solid fa-file-shield" style="color: var(--primary-color);"></i> Documents de Preuve associés (dossier CR)
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="proof-file-btn" target="_blank">
+                                    <i class="fa-solid fa-file-pdf text-danger fa-2x"></i>
+                                    <div class="proof-file-info">
+                                        <span class="proof-file-name">Rapport final — Projet Pépinière</span>
+                                        <span class="proof-file-size">PDF | Politique QoS voix et séparation des flux VoIP (VLAN 54) et vidéosurveillance (VLAN 55)</span>
+                                    </div>
+                                    <i class="fa-solid fa-download btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="level-heading mt-5">
+                        <span class="level-tag level-tag-secondary">Niveau 2 · BUT 2 (S4) / BUT 3</span>
+                        <h4>Administrer les communications unifiées et les services vidéo de l'entreprise</h4>
+                    </div>
+
+                    <!-- AC35.01ROM -->
+                    <div class="ac-detail-card" id="AC3501ROM">
+                        <span class="detail-badge">AC35.01ROM</span>
+                        <span class="status-pill status-pill-upcoming"><i class="fa-regular fa-clock"></i> À venir (S4 / BUT 3)</span>
+                        <h3>Administrer les services multimédias pour une entreprise</h3>
+
+                        <div class="ac-detail-info-block">
+                            <h6><i class="fa-solid fa-bullseye"></i> Objectif de l'apprentissage critique</h6>
+                            <p>Déployer, administrer et superviser des solutions complètes de communications unifiées (messagerie instantanée, visioconférence, streaming vidéo sur IP et services collaboratifs multimédias) en intégrant la sécurité et la qualité de service.</p>
+                        </div>
+
+                        <div class="pending-proof-box">
+                            <i class="fa-regular fa-clock fa-lg"></i>
+                            <span>Apprentissage critique de Niveau 2 (parcours ROM) — les preuves techniques seront intégrées à partir du S4 / BUT 3.</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Back button -->
+                <div class="mt-5 text-center">
+                    <a href="index.html#compétences" class="btn btn-dark btn-lg shadow-sm">
+                        <i class="fa-solid fa-arrow-left me-2"></i> Retour aux Compétences BUT
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function scrollToAC(acId) {
+            const targetElement = document.getElementById(acId);
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                targetElement.classList.remove('highlight-pulse');
+                void targetElement.offsetWidth;
+                targetElement.classList.add('highlight-pulse');
+                setTimeout(() => {
+                    targetElement.classList.remove('highlight-pulse');
+                }, 2500);
+            }
+        }
+    </script>
+</body>
+
+</html>

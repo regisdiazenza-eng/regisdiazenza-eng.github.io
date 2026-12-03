@@ -1,136 +1,399 @@
 <!DOCTYPE html>
 <html lang="fr">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <title>Portfolio des Projets - Regis Japhet</title>
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" />
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body id="page-top">
-        
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-            <a class="navbar-brand js-scroll-trigger" href="index.html">
-                <span class="d-block d-lg-none">Regis Japhet</span>
-                
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Retour Accueil</a></li>
-                    <li class="nav-item"><a class="nav-link" href="index.html#compétences">Mes Compétences</a></li>
-                </ul>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Portfolio des Projets — Regis Japhet Diazenza Mouanda</title>
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+
+    <style>
+        :root {
+            --ink-900: #0f172a;
+            --ink-700: #334155;
+            --ink-500: #64748b;
+            --border-subtle: #e2e8f0;
+            --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.06);
+            --shadow-hover: 0 18px 38px rgba(15, 23, 42, 0.11);
+            --transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--ink-700);
+            background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            text-transform: none;
+            letter-spacing: -0.02em;
+        }
+
+        #sideNav {
+            background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 4px 0 24px rgba(15, 23, 42, 0.18);
+        }
+
+        .sidebar-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem 1.25rem;
+        }
+
+        .sidebar-avatar {
+            width: 72px;
+            height: 72px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.55rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 24px rgba(37, 99, 235, 0.35);
+            border: 3px solid rgba(255, 255, 255, 0.18);
+            margin-bottom: 0.8rem;
+        }
+
+        .sidebar-name {
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.98rem;
+            line-height: 1.3;
+        }
+
+        .sidebar-role {
+            color: #94a3b8;
+            font-size: 0.76rem;
+            margin-top: 0.2rem;
+        }
+
+        #sideNav .navbar-nav {
+            width: 100%;
+            padding: 0 0.85rem;
+        }
+
+        #sideNav .nav-section-label {
+            color: #64748b;
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 0.85rem 0.75rem 0.35rem;
+            text-align: left;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link {
+            color: #cbd5e1;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.88rem;
+            text-transform: none;
+            letter-spacing: 0;
+            padding: 0.56rem 0.9rem;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            transition: var(--transition);
+            text-align: left;
+            margin-bottom: 0.18rem;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link:hover,
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            color: #ffffff;
+            background: rgba(37, 99, 235, 0.25);
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.9), rgba(6, 182, 212, 0.85));
+        }
+
+        .sidebar-comp-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .page-wrapper {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 4.5rem 1.5rem;
+        }
+
+        @media (min-width: 992px) {
+            .page-wrapper {
+                padding: 4.5rem 3.5rem;
+            }
+        }
+
+        .page-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            border-radius: 20px;
+            padding: 2.75rem;
+            margin-bottom: 2.75rem;
+            border-left: 6px solid #2563eb;
+            box-shadow: 0 16px 34px rgba(15, 23, 42, 0.14);
+        }
+
+        .page-hero h1 {
+            color: #ffffff;
+            font-weight: 800;
+            font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+            margin-bottom: 0.75rem;
+        }
+
+        .page-hero p {
+            color: #cbd5e1;
+            font-size: 1.04rem;
+            max-width: 780px;
+            margin-bottom: 0;
+            line-height: 1.65;
+        }
+
+        .project-card {
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+            border-radius: 18px;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .project-card-featured {
+            border-top: 5px solid #2563eb;
+        }
+
+        .project-card .card-body {
+            padding: 1.85rem;
+            flex-grow: 1;
+        }
+
+        .project-card .card-footer {
+            padding: 0 1.85rem 1.65rem;
+            background: transparent;
+            border: 0;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+    <!-- Unified Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+        <a class="navbar-brand" href="index.html">
+            <span class="d-block d-lg-none fw-bold">Regis Japhet</span>
+            <div class="d-none d-lg-flex sidebar-profile">
+                <div class="sidebar-avatar">RJ</div>
+                <div class="sidebar-name">Regis Japhet<br />Diazenza Mouanda</div>
+                <div class="sidebar-role">BUT R&amp;T · Parcours ROM</div>
             </div>
-        </nav>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav">
+                <li class="nav-section-label">Navigation</li>
+                <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#cv"><i class="fa-solid fa-file-lines"></i> CV &amp; Parcours</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#compétences"><i class="fa-solid fa-graduation-cap"></i> Compétences BUT</a></li>
+                <li class="nav-item"><a class="nav-link active" href="projets.html"><i class="fa-solid fa-layer-group"></i> Projets</a></li>
 
-        <div class="container-fluid p-0">
-            <section class="resume-section">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Mes Projets & Réalisations</h2>
-                    <p class="lead mb-5">Vue d'ensemble des projets techniques réalisés durant mon cursus BUT R&T et mes développements personnels.</p>
+                <li class="nav-section-label">Dossiers de compétences</li>
+                <li class="nav-item"><a class="nav-link" href="administrer.html"><span class="sidebar-comp-dot" style="background: #f59e0b;"></span> Administrer</a></li>
+                <li class="nav-item"><a class="nav-link" href="connecter.html"><span class="sidebar-comp-dot" style="background: #2563eb;"></span> Connecter</a></li>
+                <li class="nav-item"><a class="nav-link" href="programmer.html"><span class="sidebar-comp-dot" style="background: #06b6d4;"></span> Programmer</a></li>
+                <li class="nav-item"><a class="nav-link" href="rapprocher.html"><span class="sidebar-comp-dot" style="background: #65a30d;"></span> Rapprocher</a></li>
+                <li class="nav-item"><a class="nav-link" href="unifier.html"><span class="sidebar-comp-dot" style="background: #60a5fa;"></span> Unifier</a></li>
+            </ul>
+        </div>
+    </nav>
 
-                    <div class="row">
-                        
-                        <div class="col-lg-6 mb-4">
-                            <div class="card h-100 shadow border-0">
-                                <div class="card-body">
-                                    <div class="d-flex justify-content-between align-items-center mb-3">
-                                        <h4 class="card-title text-primary mb-0">Transmission de Signal</h4>
-                                        <i class="fa-solid fa-tower-broadcast fa-2x text-muted"></i>
-                                    </div>
-                                    <h6 class="card-subtitle mb-2 text-primary">Compétence : Connecter</h6>
-                                    <p class="card-text">
-                                        Analyse complète de la transmission sur câbles CAT6 et coaxiaux. Simulation et mesures de bande passante.
-                                    </p>
-                                    <div class="mb-3">
-                                        <span class="badge bg-primary">LTSpice</span>
-                                        <span class="badge bg-primary">Matlab</span>
+    <div class="container-fluid p-0">
+        <div class="page-wrapper">
+            <div class="page-hero">
+                <h1><i class="fa-solid fa-layer-group me-2 text-info"></i>Mes Projets &amp; Réalisations</h1>
+                <p>Vue d'ensemble des projets techniques majeurs réalisés durant mon cursus en BUT Réseaux &amp; Télécommunications ainsi que mes développements personnels.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Featured: Projet Pépinière -->
+                <div class="col-lg-12">
+                    <div class="project-card project-card-featured">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+                                <div>
+                                    <span class="badge bg-primary mb-2">Projet intégrateur majeur · S2</span>
+                                    <h3 class="fw-bold mb-1" style="color: var(--ink-900);">Projet Pépinière — Réseau d'Entreprise Complet</h3>
+                                    <div class="small fw-semibold text-muted">
+                                        Compétences : <span class="text-warning">Administrer</span> · <span class="text-primary">Connecter</span> · <span class="text-info">Programmer</span> · <span class="text-success">Rapprocher</span> · <span class="text-dark">Unifier</span>
                                     </div>
                                 </div>
-                                <div class="card-footer bg-transparent border-top-0">
-                                    <a href="SAE13.html" class="btn btn-outline-primary w-100" target="_blank">Voir les détails techniques</a>
-                                </div>
+                                <i class="fa-solid fa-building-shield fa-2x text-primary"></i>
+                            </div>
+                            <p class="mb-3" style="line-height: 1.7;">
+                                Conception et déploiement complet de l'infrastructure informatique d'une entreprise en pépinière (équipe de 5 étudiants) : réseau Cisco 6 VLANs, EtherChannel LACP, NAT Overload, SSH, ACL étendues et sécurisation contre le VLAN Hopping ; administration Windows Server 2016 (AD DS, DNS, DHCP, GPO) et postes Windows/Linux/macOS ; téléphonie IP Asterisk (Cisco &amp; Fanvil, QoS, trunks SIP) ; chaîne IoT LoRaWAN (Arduino LA66, ChirpStack, analyse spectrale SDRSharp &amp; GSP-730) et services Docker (Flask, SQLAlchemy/MySQL, TFTP, MQTT).
+                            </p>
+                            <div class="d-flex flex-wrap gap-1">
+                                <span class="badge bg-warning text-dark">Cisco / VLAN / ACL</span>
+                                <span class="badge bg-warning text-dark">Active Directory / Docker</span>
+                                <span class="badge bg-primary">ToIP Asterisk</span>
+                                <span class="badge bg-primary">IoT LoRaWAN / RF</span>
+                                <span class="badge bg-info text-dark">Python / Scapy / Flask</span>
+                                <span class="badge bg-light text-dark border">Travail d'équipe (RACI / Gantt)</span>
                             </div>
                         </div>
-
-                        <div class="col-lg-6 mb-4">
-                            <div class="card h-100 shadow border-0">
-                                <div class="card-body">
-                                    <div class="d-flex justify-content-between align-items-center mb-3">
-                                        <h4 class="card-title text-warning mb-0">Administration & Sécurité</h4>
-                                        <i class="fa-solid fa-user-shield fa-2x text-muted"></i>
-                                    </div>
-                                    <h6 class="card-subtitle mb-2 text-warning">Compétence : Administrer</h6>
-                                    <p class="card-text">
-                                        Projet de sensibilisation aux risques numériques et obtention de certifications professionnelles (Cisco/ANSSI).
-                                    </p>
-                                    <div class="mb-3">
-                                        <span class="badge bg-warning text-dark">Gestion de projet</span>
-                                        <span class="badge bg-warning text-dark">Cybersécurité</span>
-                                    </div>
-                                </div>
-                                <div class="card-footer bg-transparent border-top-0">
-                                    <a href="administrer.html" class="btn btn-outline-warning text-dark w-100" target="_blank">Voir le dossier complet</a>
-                                </div>
-                            </div>
+                        <div class="card-footer">
+                            <a href="CR/P%C3%A9pini%C3%A8re.pdf" class="btn btn-dark w-100 fw-semibold py-2 rounded-3" target="_blank">
+                                <i class="fa-solid fa-file-pdf text-danger me-2"></i>Consulter le rapport final (Pépinière.pdf)
+                            </a>
                         </div>
-
-                        <div class="col-lg-6 mb-4">
-                            <div class="card h-100 shadow border-0">
-                                <div class="card-body">
-                                    <div class="d-flex justify-content-between align-items-center mb-3">
-                                        <h4 class="card-title text-info mb-0">Outil de Web Scraping</h4>
-                                        <i class="fa-brands fa-gitlab fa-2x text-danger"></i>
-                                    </div>
-                                    <h6 class="card-subtitle mb-2 text-info">Compétence : Programmer</h6>
-                                    <p class="card-text">
-                                        Développement d'un script d'extraction et de traitement automatisé de données.
-                                    </p>
-                                    <div class="mb-3">
-                                        <span class="badge bg-info text-dark">Python</span>
-                                        <span class="badge bg-light text-dark border">Travail de groupe</span>
-                                        
-                                    </div>
-                                </div>
-                                <div class="card-footer bg-transparent border-top-0">
-                                    <button class="btn btn-outline-secondary w-100 disabled" style="border-style: dashed;">
-                                        <i class="fa-solid fa-lock"></i> Dépôt GitLab Privé
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-6 mb-4">
-                            <div class="card h-100 shadow border-0">
-                                <div class="card-body">
-                                    <div class="d-flex justify-content-between align-items-center mb-3">
-                                        <h4 class="card-title text-info mb-0">Portfolio Personnel</h4>
-                                        <i class="fa-solid fa-laptop-code fa-2x text-muted"></i>
-                                    </div>
-                                    <h6 class="card-subtitle mb-2 text-info">Compétence : Programmer</h6>
-                                    <p class="card-text">
-                                        Conception et déploiement de ce site web responsive pour présenter mon identité numérique.
-                                    </p>
-                                    <div class="mb-3">
-                                        <span class="badge bg-info text-dark">HTML5/CSS3</span>
-                                        <span class="badge bg-info text-dark">Bootstrap</span>
-                                        <span class="badge bg-dark">GitHub Pages</span>
-                                    </div>
-                                </div>
-                                <div class="card-footer bg-transparent border-top-0">
-                                    <a href="https://github.com/regisdiazenza-eng/regisdiazenza-eng.github.io" target="_blank" class="btn btn-outline-dark w-100"><i class="fa-brands fa-github"></i> Voir le code source</a>
-                                </div>
-                            </div>
-                        </div>
-
                     </div>
                 </div>
-            </section>
-        </div>
 
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="js/scripts.js"></script>
-    </body>
+                <!-- Transmission de Signal -->
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="fw-bold text-primary mb-0">Transmission de Signal (SAÉ 1.3)</h4>
+                                <i class="fa-solid fa-tower-broadcast fa-2x text-primary opacity-75"></i>
+                            </div>
+                            <div class="small fw-semibold text-primary mb-2">Compétence : Connecter</div>
+                            <p style="line-height: 1.65;">
+                                Étude complète et simulation physique de la transmission sur câbles Ethernet Cat6 et coaxiaux : modélisation Simulink, paramètres primaires et calculs d'impédance caractéristique.
+                            </p>
+                            <div class="d-flex flex-wrap gap-1">
+                                <span class="badge bg-primary">Matlab / Simulink</span>
+                                <span class="badge bg-primary">LTSpice</span>
+                                <span class="badge bg-light text-dark border">Cat6 U/UTP</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="SAE13.html" class="btn btn-outline-primary w-100 fw-semibold rounded-3" target="_blank">
+                                Voir les détails techniques <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Administration & Sécurité -->
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="fw-bold text-warning mb-0">Administration &amp; Sécurité</h4>
+                                <i class="fa-solid fa-user-shield fa-2x text-warning opacity-75"></i>
+                            </div>
+                            <div class="small fw-semibold text-warning mb-2">Compétence : Administrer</div>
+                            <p style="line-height: 1.65;">
+                                Sensibilisation aux risques numériques, administration d'équipements Cisco et serveurs Windows/Linux, et obtention de 4 certifications professionnelles (Cisco &amp; ANSSI).
+                            </p>
+                            <div class="d-flex flex-wrap gap-1">
+                                <span class="badge bg-warning text-dark">Cisco IOS</span>
+                                <span class="badge bg-warning text-dark">Cybersécurité</span>
+                                <span class="badge bg-light text-dark border">ANSSI / Cisco</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="administrer.html" class="btn btn-outline-warning text-dark w-100 fw-semibold rounded-3">
+                                Voir le dossier complet <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Outil de Web Scraping -->
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="fw-bold text-info mb-0">Outil de Web Scraping &amp; Analyse</h4>
+                                <i class="fa-brands fa-gitlab fa-2x text-danger"></i>
+                            </div>
+                            <div class="small fw-semibold text-info mb-2">Compétence : Programmer</div>
+                            <p style="line-height: 1.65;">
+                                Développement en équipe d'une chaîne Python d'extraction, de nettoyage (Pandas), de transformation CSV/JSON et de visualisation graphique de données en ligne.
+                            </p>
+                            <div class="d-flex flex-wrap gap-1">
+                                <span class="badge bg-info text-dark">Python</span>
+                                <span class="badge bg-info text-dark">Pandas / JSON</span>
+                                <span class="badge bg-light text-dark border">Travail de groupe</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-outline-secondary w-100 disabled rounded-3" style="border-style: dashed;">
+                                <i class="fa-solid fa-lock me-1"></i> Dépôt GitLab Privé
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Personnel -->
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="fw-bold text-info mb-0">Portfolio Personnel Professionnel</h4>
+                                <i class="fa-solid fa-laptop-code fa-2x text-info opacity-75"></i>
+                            </div>
+                            <div class="small fw-semibold text-info mb-2">Compétence : Programmer</div>
+                            <p style="line-height: 1.65;">
+                                Conception, refonte graphique et déploiement continu de ce site web responsive présentant mon CV, mes certifications et l'ensemble de mes 5 compétences BUT R&amp;T.
+                            </p>
+                            <div class="d-flex flex-wrap gap-1">
+                                <span class="badge bg-info text-dark">HTML5 / CSS3</span>
+                                <span class="badge bg-info text-dark">Bootstrap 5</span>
+                                <span class="badge bg-dark">GitHub Pages</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="https://github.com/regisdiazenza-eng/regisdiazenza-eng.github.io" target="_blank"
+                                class="btn btn-outline-dark w-100 fw-semibold rounded-3">
+                                <i class="fa-brands fa-github me-1"></i> Voir le code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5 text-center">
+                <a href="index.html" class="btn btn-dark btn-lg shadow-sm px-4 rounded-3">
+                    <i class="fa-solid fa-arrow-left me-2"></i> Retour à l'Accueil
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+
 </html>
